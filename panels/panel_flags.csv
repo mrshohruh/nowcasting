@@ -11,23 +11,14 @@ ind_total,2019-09,weights: same_year
 ind_total,2019-10,weights: same_year
 ind_total,2019-11,weights: same_year
 ind_total,2019-12,weights: same_year
-ind_total,2019-04,outlier in SA panel (> 4 robust SD): value_clean missing
-ind_total,2019-05,outlier in SA panel (> 4 robust SD): value_clean missing
 ind_total,2019-07,outlier in SA panel (> 4 robust SD): value_clean missing
-ind_total,2019-09,outlier in SA panel (> 4 robust SD): value_clean missing
+ind_total,2019-08,outlier in SA panel (> 4 robust SD): value_clean missing
 ind_total,2019-11,outlier in SA panel (> 4 robust SD): value_clean missing
 ind_total,2019-12,outlier in SA panel (> 4 robust SD): value_clean missing
-ind_total,2020-06,outlier in SA panel (> 4 robust SD): value_clean missing
-ind_total,2020-07,outlier in SA panel (> 4 robust SD): value_clean missing
-ind_total,2020-10,outlier in SA panel (> 4 robust SD): value_clean missing
-ind_total,2020-11,outlier in SA panel (> 4 robust SD): value_clean missing
-ind_total,2021-03,outlier in SA panel (> 4 robust SD): value_clean missing
-ind_total,2021-07,outlier in SA panel (> 4 robust SD): value_clean missing
 ind_total,2023-01,outlier in SA panel (> 4 robust SD): value_clean missing
 ind_total,2023-03,outlier in SA panel (> 4 robust SD): value_clean missing
 ind_total,2023-04,outlier in SA panel (> 4 robust SD): value_clean missing
 ind_total,2024-04,outlier in SA panel (> 4 robust SD): value_clean missing
-ind_total,2024-05,outlier in SA panel (> 4 robust SD): value_clean missing
 ind_mining,2019-01,weights: same_year
 ind_mining,2019-02,weights: same_year
 ind_mining,2019-03,weights: same_year
@@ -40,10 +31,21 @@ ind_mining,2019-09,weights: same_year
 ind_mining,2019-10,weights: same_year
 ind_mining,2019-11,weights: same_year
 ind_mining,2019-12,weights: same_year
+ind_mining,2019-02,outlier in SA panel (> 4 robust SD): value_clean missing
 ind_mining,2019-03,outlier in SA panel (> 4 robust SD): value_clean missing
 ind_mining,2019-04,outlier in SA panel (> 4 robust SD): value_clean missing
 ind_mining,2019-07,outlier in SA panel (> 4 robust SD): value_clean missing
 ind_mining,2019-08,outlier in SA panel (> 4 robust SD): value_clean missing
+ind_mining,2019-11,outlier in SA panel (> 4 robust SD): value_clean missing
+ind_mining,2019-12,outlier in SA panel (> 4 robust SD): value_clean missing
+ind_mining,2020-08,outlier in SA panel (> 4 robust SD): value_clean missing
+ind_mining,2020-11,outlier in SA panel (> 4 robust SD): value_clean missing
+ind_mining,2021-06,outlier in SA panel (> 4 robust SD): value_clean missing
+ind_mining,2021-07,outlier in SA panel (> 4 robust SD): value_clean missing
+ind_mining,2021-12,outlier in SA panel (> 4 robust SD): value_clean missing
+ind_mining,2022-01,outlier in SA panel (> 4 robust SD): value_clean missing
+ind_mining,2024-12,outlier in SA panel (> 4 robust SD): value_clean missing
+ind_mining,2026-06,outlier in SA panel (> 4 robust SD): value_clean missing
 ind_mining,2026-09,outlier in SA panel (> 4 robust SD): value_clean missing
 ind_manuf,2019-01,weights: same_year
 ind_manuf,2019-02,weights: same_year
@@ -93,7 +95,6 @@ constr,2021-11,weights: same_year
 constr,2021-12,weights: same_year
 constr,2023-01,outlier in SA panel (> 4 robust SD): value_clean missing
 constr,2023-02,outlier in SA panel (> 4 robust SD): value_clean missing
-constr,2024-01,outlier in SA panel (> 4 robust SD): value_clean missing
 constr,2024-02,outlier in SA panel (> 4 robust SD): value_clean missing
 retail,2020-01,weights: same_year
 retail,2020-02,weights: same_year
@@ -109,9 +110,6 @@ retail,2020-11,weights: same_year
 retail,2020-12,weights: same_year
 retail,2020-04,outlier in SA panel (> 4 robust SD): value_clean missing
 retail,2020-06,outlier in SA panel (> 4 robust SD): value_clean missing
-retail,2020-12,outlier in SA panel (> 4 robust SD): value_clean missing
-retail,2021-01,outlier in SA panel (> 4 robust SD): value_clean missing
-retail,2025-11,outlier in SA panel (> 4 robust SD): value_clean missing
 retail,2026-03,outlier in SA panel (> 4 robust SD): value_clean missing
 retail,2026-04,outlier in SA panel (> 4 robust SD): value_clean missing
 wholesale,2020-01,weights: same_year
@@ -134,10 +132,11 @@ wholesale,2020-12,outlier in SA panel (> 4 robust SD): value_clean missing
 wholesale,2021-01,outlier in SA panel (> 4 robust SD): value_clean missing
 wholesale,2022-10,outlier in SA panel (> 4 robust SD): value_clean missing
 wholesale,2022-11,outlier in SA panel (> 4 robust SD): value_clean missing
+wholesale,2023-10,outlier in SA panel (> 4 robust SD): value_clean missing
 wholesale,2023-11,outlier in SA panel (> 4 robust SD): value_clean missing
 wholesale,2023-12,outlier in SA panel (> 4 robust SD): value_clean missing
-wholesale,2025-11,outlier in SA panel (> 4 robust SD): value_clean missing
 wholesale,2026-03,outlier in SA panel (> 4 robust SD): value_clean missing
+wholesale,2026-10,outlier in SA panel (> 4 robust SD): value_clean missing
 mkt_trade,2024-01,weights: same_year
 mkt_trade,2024-02,weights: same_year
 mkt_trade,2024-03,weights: same_year
@@ -308,19 +307,28 @@ mkt_other,2024-09,weights: same_year
 mkt_other,2024-10,weights: same_year
 mkt_other,2024-11,weights: same_year
 mkt_other,2024-12,weights: same_year
+exports_nogold,2024-01,outlier in SA panel (> 4 robust SD): value_clean missing
+exports_nogold,2024-02,outlier in SA panel (> 4 robust SD): value_clean missing
 exports_nogold,2024-06,outlier in SA panel (> 4 robust SD): value_clean missing
 exports_nogold,2024-07,outlier in SA panel (> 4 robust SD): value_clean missing
-exports_nogold,2024-10,outlier in SA panel (> 4 robust SD): value_clean missing
+exports_nogold,2024-11,outlier in SA panel (> 4 robust SD): value_clean missing
 exports_nogold,2024-12,outlier in SA panel (> 4 robust SD): value_clean missing
 exports_nogold,2025-01,outlier in SA panel (> 4 robust SD): value_clean missing
+exports_gold,2024-01,outlier in SA panel (> 4 robust SD): value_clean missing
 exports_gold,2024-02,outlier in SA panel (> 4 robust SD): value_clean missing
 exports_gold,2024-03,outlier in SA panel (> 4 robust SD): value_clean missing
 exports_gold,2024-08,outlier in SA panel (> 4 robust SD): value_clean missing
+exports_gold,2024-10,outlier in SA panel (> 4 robust SD): value_clean missing
 exports_gold,2024-12,outlier in SA panel (> 4 robust SD): value_clean missing
+exports_gold,2025-01,outlier in SA panel (> 4 robust SD): value_clean missing
 exports_gold,2025-02,outlier in SA panel (> 4 robust SD): value_clean missing
+exports_gold,2025-03,outlier in SA panel (> 4 robust SD): value_clean missing
+exports_gold,2025-10,outlier in SA panel (> 4 robust SD): value_clean missing
+exports_gold,2025-11,outlier in SA panel (> 4 robust SD): value_clean missing
+exports_total,2023-02,outlier in SA panel (> 4 robust SD): value_clean missing
+exports_total,2026-02,outlier in SA panel (> 4 robust SD): value_clean missing
 imports,2023-06,outlier in SA panel (> 4 robust SD): value_clean missing
 imports,2023-07,outlier in SA panel (> 4 robust SD): value_clean missing
-usd_rate,2018-06,outlier in SA panel (> 4 robust SD): value_clean missing
 usd_rate,2018-10,outlier in SA panel (> 4 robust SD): value_clean missing
 usd_rate,2019-08,outlier in SA panel (> 4 robust SD): value_clean missing
 usd_rate,2019-09,outlier in SA panel (> 4 robust SD): value_clean missing
@@ -343,22 +351,27 @@ ppi,2015-05,outlier in SA panel (> 4 robust SD): value_clean missing
 ppi,2017-06,outlier in SA panel (> 4 robust SD): value_clean missing
 ppi,2017-09,outlier in SA panel (> 4 robust SD): value_clean missing
 ppi,2017-11,outlier in SA panel (> 4 robust SD): value_clean missing
+ppi,2018-09,outlier in SA panel (> 4 robust SD): value_clean missing
 ppi,2018-11,outlier in SA panel (> 4 robust SD): value_clean missing
 ppi,2018-12,outlier in SA panel (> 4 robust SD): value_clean missing
 ppi,2019-01,outlier in SA panel (> 4 robust SD): value_clean missing
+ppi,2019-04,outlier in SA panel (> 4 robust SD): value_clean missing
 ppi,2019-08,outlier in SA panel (> 4 robust SD): value_clean missing
 ppi,2019-09,outlier in SA panel (> 4 robust SD): value_clean missing
 ppi,2023-10,outlier in SA panel (> 4 robust SD): value_clean missing
+ppi,2026-05,outlier in SA panel (> 4 robust SD): value_clean missing
 m2_real,2017-09,outlier in SA panel (> 4 robust SD): value_clean missing
 reserves_fx,2022-12,outlier in SA panel (> 4 robust SD): value_clean missing
 reserves_fx,2024-01,outlier in SA panel (> 4 robust SD): value_clean missing
 reserves_fx,2025-02,outlier in SA panel (> 4 robust SD): value_clean missing
 reserves_fx,2025-06,outlier in SA panel (> 4 robust SD): value_clean missing
+reserves_fx,2026-10,outlier in SA panel (> 4 robust SD): value_clean missing
 reserves_gold,2026-01,outlier in SA panel (> 4 robust SD): value_clean missing
 rate_deposit_hh,2020-07,outlier in SA panel (> 4 robust SD): value_clean missing
 rate_deposit_hh,2020-08,outlier in SA panel (> 4 robust SD): value_clean missing
 rate_deposit_hh,2021-02,outlier in SA panel (> 4 robust SD): value_clean missing
 rate_loan_hh,2019-02,outlier in SA panel (> 4 robust SD): value_clean missing
+rate_loan_hh,2019-08,outlier in SA panel (> 4 robust SD): value_clean missing
 rate_loan_hh,2020-04,outlier in SA panel (> 4 robust SD): value_clean missing
 rate_loan_hh,2021-01,outlier in SA panel (> 4 robust SD): value_clean missing
 rate_loan_firms,2020-07,outlier in SA panel (> 4 robust SD): value_clean missing
@@ -366,14 +379,13 @@ rate_loan_firms,2021-01,outlier in SA panel (> 4 robust SD): value_clean missing
 rate_loan_firms,2022-04,outlier in SA panel (> 4 robust SD): value_clean missing
 new_small_business,2022-09,outlier in SA panel (> 4 robust SD): value_clean missing
 new_small_business,2022-10,outlier in SA panel (> 4 robust SD): value_clean missing
-new_small_business,2023-11,outlier in SA panel (> 4 robust SD): value_clean missing
+new_small_business,2022-11,outlier in SA panel (> 4 robust SD): value_clean missing
 new_small_business,2025-08,outlier in SA panel (> 4 robust SD): value_clean missing
 new_small_business,2025-09,outlier in SA panel (> 4 robust SD): value_clean missing
-operating_enterprises,2022-02,outlier in SA panel (> 4 robust SD): value_clean missing
-operating_enterprises,2023-02,outlier in SA panel (> 4 robust SD): value_clean missing
+operating_enterprises,2023-01,outlier in SA panel (> 4 robust SD): value_clean missing
 operating_enterprises,2023-03,outlier in SA panel (> 4 robust SD): value_clean missing
-operating_enterprises,2024-02,outlier in SA panel (> 4 robust SD): value_clean missing
-operating_enterprises,2025-01,outlier in SA panel (> 4 robust SD): value_clean missing
+operating_enterprises,2024-01,outlier in SA panel (> 4 robust SD): value_clean missing
+operating_enterprises,2025-12,outlier in SA panel (> 4 robust SD): value_clean missing
 gdp,2020Q2,outlier in SA panel (> 4 robust SD): value_clean missing
 gdp,2020Q4,outlier in SA panel (> 4 robust SD): value_clean missing
 gva,2020Q2,outlier in SA panel (> 4 robust SD): value_clean missing

@@ -1,0 +1,1051 @@
+{
+ "run_id": "2026-12-01",
+ "vintage_date": "2026-12-01",
+ "compared_with": "the store before this run",
+ "series": {
+  "ind_total_real": {
+   "summary": "1 new (2026-10)",
+   "new": [
+    {
+     "item": "B, C, D, E",
+     "ref_period": "2026-10",
+     "value": 108.0
+    }
+   ],
+   "revised": [],
+   "removed": [],
+   "unchanged": 93
+  },
+  "ind_mining_real": {
+   "summary": "1 new (2026-10)",
+   "new": [
+    {
+     "item": "B",
+     "ref_period": "2026-10",
+     "value": 104.1
+    }
+   ],
+   "revised": [],
+   "removed": [],
+   "unchanged": 93
+  },
+  "ind_manuf_real": {
+   "summary": "1 new (2026-10)",
+   "new": [
+    {
+     "item": "C",
+     "ref_period": "2026-10",
+     "value": 108.5
+    }
+   ],
+   "revised": [],
+   "removed": [],
+   "unchanged": 93
+  },
+  "ind_elec_real": {
+   "summary": "1 new (2026-10)",
+   "new": [
+    {
+     "item": "D",
+     "ref_period": "2026-10",
+     "value": 109.0
+    }
+   ],
+   "revised": [],
+   "removed": [],
+   "unchanged": 93
+  },
+  "ind_total_nom": {
+   "summary": "4 new (2026-10), 7 revised",
+   "new": [
+    {
+     "item": "B",
+     "ref_period": "2026-10",
+     "value": 79789.9
+    },
+    {
+     "item": "B, C, D, E",
+     "ref_period": "2026-10",
+     "value": 1221390.4
+    },
+    {
+     "item": "C",
+     "ref_period": "2026-10",
+     "value": 1060464.9
+    },
+    {
+     "item": "D",
+     "ref_period": "2026-10",
+     "value": 74240.5
+    }
+   ],
+   "revised": [
+    {
+     "item": "B, C, D, E",
+     "ref_period": "2019-12",
+     "old": 322535.8,
+     "new": 413829.3
+    },
+    {
+     "item": "B, C, D, E",
+     "ref_period": "2020-12",
+     "old": 368740.2,
+     "new": 477748.7
+    },
+    {
+     "item": "B, C, D, E",
+     "ref_period": "2021-12",
+     "old": 456056.1,
+     "new": 582431.5
+    },
+    {
+     "item": "B, C, D, E",
+     "ref_period": "2022-12",
+     "old": 553265.0,
+     "new": 695285.2
+    },
+    {
+     "item": "B, C, D, E",
+     "ref_period": "2023-12",
+     "old": 658991.7,
+     "new": 834193.8
+    },
+    {
+     "item": "B, C, D, E",
+     "ref_period": "2024-12",
+     "old": 885818.9,
+     "new": 1058702.2
+    },
+    {
+     "item": "B, C, D, E",
+     "ref_period": "2025-12",
+     "old": 1101130.8,
+     "new": 1288685.2
+    }
+   ],
+   "removed": [],
+   "unchanged": 365
+  },
+  "constr_real": {
+   "summary": "1 new (2026-10), 6 revised",
+   "new": [
+    {
+     "item": "1700",
+     "ref_period": "2026-10",
+     "value": 111.0
+    }
+   ],
+   "revised": [
+    {
+     "item": "1700",
+     "ref_period": "2025-11",
+     "old": 114.5948261075,
+     "new": 114.6
+    },
+    {
+     "item": "1700",
+     "ref_period": "2026-02",
+     "old": 110.5852031769,
+     "new": 110.6
+    },
+    {
+     "item": "1700",
+     "ref_period": "2026-03",
+     "old": 115.4827042075,
+     "new": 115.5
+    },
+    {
+     "item": "1700",
+     "ref_period": "2026-04",
+     "old": 114.1179643447,
+     "new": 114.1
+    },
+    {
+     "item": "1700",
+     "ref_period": "2026-06",
+     "old": 113.8147328923,
+     "new": 113.8
+    },
+    {
+     "item": "1700",
+     "ref_period": "2026-09",
+     "old": 112.2831606699,
+     "new": 112.3
+    }
+   ],
+   "removed": [],
+   "unchanged": 63
+  },
+  "constr_nom": {
+   "summary": "1 new (2026-10)",
+   "new": [
+    {
+     "item": "1700",
+     "ref_period": "2026-10",
+     "value": 370699.6
+    }
+   ],
+   "revised": [],
+   "removed": [],
+   "unchanged": 69
+  },
+  "retail_real": {
+   "summary": "1 new (2026-10)",
+   "new": [
+    {
+     "item": "1700",
+     "ref_period": "2026-10",
+     "value": 119.4
+    }
+   ],
+   "revised": [],
+   "removed": [],
+   "unchanged": 81
+  },
+  "retail_nom": {
+   "summary": "1 new (2026-10), 1 revised",
+   "new": [
+    {
+     "item": "1700",
+     "ref_period": "2026-10",
+     "value": 487253116.1
+    }
+   ],
+   "revised": [
+    {
+     "item": "1700",
+     "ref_period": "2025-10",
+     "old": 356606017.6,
+     "new": 385610830.2
+    }
+   ],
+   "removed": [],
+   "unchanged": 80
+  },
+  "wholesale_real": {
+   "summary": "1 new (2026-10)",
+   "new": [
+    {
+     "item": "1700",
+     "ref_period": "2026-10",
+     "value": 117.5
+    }
+   ],
+   "revised": [],
+   "removed": [],
+   "unchanged": 81
+  },
+  "wholesale_nom": {
+   "summary": "1 new (2026-10), 1 revised",
+   "new": [
+    {
+     "item": "1700",
+     "ref_period": "2026-10",
+     "value": 590335128.7
+    }
+   ],
+   "revised": [
+    {
+     "item": "1700",
+     "ref_period": "2025-10",
+     "old": 393865713.2,
+     "new": 474747959.0
+    }
+   ],
+   "removed": [],
+   "unchanged": 80
+  },
+  "agri_real_q": {
+   "summary": "1 new (2026Q3)",
+   "new": [
+    {
+     "item": "1700",
+     "ref_period": "2026Q3",
+     "value": 104.6
+    }
+   ],
+   "revised": [],
+   "removed": [],
+   "unchanged": 15
+  },
+  "mkt_services_growth": {
+   "summary": "14 new (2026-10)",
+   "new": [
+    {
+     "item": "100",
+     "ref_period": "2026-10",
+     "value": 113.0
+    },
+    {
+     "item": "493-494",
+     "ref_period": "2026-10",
+     "value": 116.4
+    },
+    {
+     "item": "71",
+     "ref_period": "2026-10",
+     "value": 123.7
+    },
+    {
+     "item": "77",
+     "ref_period": "2026-10",
+     "value": 109.2
+    },
+    {
+     "item": "95",
+     "ref_period": "2026-10",
+     "value": 111.1
+    },
+    {
+     "item": "96",
+     "ref_period": "2026-10",
+     "value": 114.6
+    },
+    {
+     "item": "G",
+     "ref_period": "2026-10",
+     "value": 117.7
+    },
+    {
+     "item": "H",
+     "ref_period": "2026-10",
+     "value": 115.5
+    },
+    {
+     "item": "I",
+     "ref_period": "2026-10",
+     "value": 112.6
+    },
+    {
+     "item": "J",
+     "ref_period": "2026-10",
+     "value": 122.2
+    },
+    {
+     "item": "K",
+     "ref_period": "2026-10",
+     "value": 120.4
+    },
+    {
+     "item": "L",
+     "ref_period": "2026-10",
+     "value": 114.9
+    },
+    {
+     "item": "P",
+     "ref_period": "2026-10",
+     "value": 119.1
+    },
+    {
+     "item": "Q",
+     "ref_period": "2026-10",
+     "value": 113.4
+    }
+   ],
+   "revised": [],
+   "removed": [],
+   "unchanged": 462
+  },
+  "mkt_services_nom": {
+   "summary": "14 new (2026-10), 14 revised",
+   "new": [
+    {
+     "item": "100",
+     "ref_period": "2026-10",
+     "value": 57415.3
+    },
+    {
+     "item": "493-494",
+     "ref_period": "2026-10",
+     "value": 96125.9
+    },
+    {
+     "item": "71",
+     "ref_period": "2026-10",
+     "value": 16461.6
+    },
+    {
+     "item": "77",
+     "ref_period": "2026-10",
+     "value": 12984.1
+    },
+    {
+     "item": "95",
+     "ref_period": "2026-10",
+     "value": 13602.0
+    },
+    {
+     "item": "96",
+     "ref_period": "2026-10",
+     "value": 20699.3
+    },
+    {
+     "item": "G",
+     "ref_period": "2026-10",
+     "value": 267666.6
+    },
+    {
+     "item": "H",
+     "ref_period": "2026-10",
+     "value": 181919.2
+    },
+    {
+     "item": "I",
+     "ref_period": "2026-10",
+     "value": 206108.7
+    },
+    {
+     "item": "J",
+     "ref_period": "2026-10",
+     "value": 87166.2
+    },
+    {
+     "item": "K",
+     "ref_period": "2026-10",
+     "value": 182547.3
+    },
+    {
+     "item": "L",
+     "ref_period": "2026-10",
+     "value": 26826.1
+    },
+    {
+     "item": "P",
+     "ref_period": "2026-10",
+     "value": 39892.9
+    },
+    {
+     "item": "Q",
+     "ref_period": "2026-10",
+     "value": 19760.7
+    }
+   ],
+   "revised": [
+    {
+     "item": "100",
+     "ref_period": "2025-10",
+     "old": 41895.7,
+     "new": 47697.5
+    },
+    {
+     "item": "493-494",
+     "ref_period": "2025-10",
+     "old": 75913.6,
+     "new": 76823.7
+    },
+    {
+     "item": "71",
+     "ref_period": "2025-10",
+     "old": 10384.1,
+     "new": 12244.5
+    },
+    {
+     "item": "77",
+     "ref_period": "2025-10",
+     "old": 10430.1,
+     "new": 11143.1
+    },
+    {
+     "item": "95",
+     "ref_period": "2025-10",
+     "old": 11828.8,
+     "new": 11673.8
+    },
+    {
+     "item": "96",
+     "ref_period": "2025-10",
+     "old": 16256.2,
+     "new": 16633.0
+    },
+    {
+     "item": "G",
+     "ref_period": "2025-10",
+     "old": 141205.5,
+     "new": 215577.8
+    },
+    {
+     "item": "H",
+     "ref_period": "2025-10",
+     "old": 150810.8,
+     "new": 154115.6
+    },
+    {
+     "item": "I",
+     "ref_period": "2025-10",
+     "old": 167261.5,
+     "new": 169517.9
+    },
+    {
+     "item": "J",
+     "ref_period": "2025-10",
+     "old": 61505.0,
+     "new": 69265.6
+    },
+    {
+     "item": "K",
+     "ref_period": "2025-10",
+     "old": 138972.8,
+     "new": 141444.0
+    },
+    {
+     "item": "L",
+     "ref_period": "2025-10",
+     "old": 21001.9,
+     "new": 22520.6
+    },
+    {
+     "item": "P",
+     "ref_period": "2025-10",
+     "old": 30419.9,
+     "new": 32346.3
+    },
+    {
+     "item": "Q",
+     "ref_period": "2025-10",
+     "old": 16512.7,
+     "new": 16468.6
+    }
+   ],
+   "removed": [],
+   "unchanged": 448
+  },
+  "freight_q": {
+   "summary": "no change",
+   "new": [],
+   "revised": [],
+   "removed": [],
+   "unchanged": 11
+  },
+  "exports_usd": {
+   "summary": "1 new (2026-10), 1 revised",
+   "new": [
+    {
+     "item": "1700",
+     "ref_period": "2026-10",
+     "value": 28927.7
+    }
+   ],
+   "revised": [
+    {
+     "item": "1700",
+     "ref_period": "2025-10",
+     "old": 29005.9,
+     "new": 29641.3
+    }
+   ],
+   "removed": [],
+   "unchanged": 68
+  },
+  "exports_gold_usd": {
+   "summary": "1 new (2026-10), 1 revised",
+   "new": [
+    {
+     "item": "71",
+     "ref_period": "2026-10",
+     "value": 465510.6
+    }
+   ],
+   "revised": [
+    {
+     "item": "71",
+     "ref_period": "2025-10",
+     "old": 51683.5,
+     "new": 50135.8
+    }
+   ],
+   "removed": [],
+   "unchanged": 44
+  },
+  "imports_usd": {
+   "summary": "1 new (2026-10), 1 revised",
+   "new": [
+    {
+     "item": "1700",
+     "ref_period": "2026-10",
+     "value": 44308.9
+    }
+   ],
+   "revised": [
+    {
+     "item": "1700",
+     "ref_period": "2025-10",
+     "old": 37533.4,
+     "new": 38587.7
+    }
+   ],
+   "removed": [],
+   "unchanged": 68
+  },
+  "usd_rate": {
+   "summary": "2 new (2026-10 to 2026-11)",
+   "new": [
+    {
+     "item": "USD",
+     "ref_period": "2026-10",
+     "value": 11907.325806451612
+    },
+    {
+     "item": "USD",
+     "ref_period": "2026-11",
+     "value": 11991.853666666666
+    }
+   ],
+   "revised": [],
+   "removed": [],
+   "unchanged": 1
+  },
+  "remittances_q": {
+   "summary": "no change",
+   "new": [],
+   "revised": [],
+   "removed": [],
+   "unchanged": 86
+  },
+  "bop_goods_exports": {
+   "summary": "no change",
+   "new": [],
+   "revised": [],
+   "removed": [],
+   "unchanged": 86
+  },
+  "bop_goods_imports": {
+   "summary": "no change",
+   "new": [],
+   "revised": [],
+   "removed": [],
+   "unchanged": 86
+  },
+  "cpi_mm": {
+   "summary": "no change",
+   "new": [],
+   "revised": [],
+   "removed": [],
+   "unchanged": 70
+  },
+  "cpi_mm_old": {
+   "summary": "no change",
+   "new": [],
+   "revised": [],
+   "removed": [],
+   "unchanged": 132
+  },
+  "ppi_mm": {
+   "summary": "1 new (2026-10)",
+   "new": [
+    {
+     "item": "1000",
+     "ref_period": "2026-10",
+     "value": 100.2
+    }
+   ],
+   "revised": [],
+   "removed": [],
+   "unchanged": 165
+  },
+  "m2": {
+   "summary": "2 new (2026-09 to 2026-10)",
+   "new": [
+    {
+     "item": "FDSB_XDC",
+     "ref_period": "2026-09",
+     "value": 461861.27516408375
+    },
+    {
+     "item": "FDSB_XDC",
+     "ref_period": "2026-10",
+     "value": 474905.21049668593
+    }
+   ],
+   "revised": [],
+   "removed": [],
+   "unchanged": 164
+  },
+  "reserves_fx": {
+   "summary": "1 new (2026-10)",
+   "new": [
+    {
+     "item": "UZB_ORA_RAFAFX_USD",
+     "ref_period": "2026-10",
+     "value": 5011.59
+    }
+   ],
+   "revised": [],
+   "removed": [],
+   "unchanged": 165
+  },
+  "reserves_gold": {
+   "summary": "1 new (2026-10)",
+   "new": [
+    {
+     "item": "UZB_ORA_RAFAGOLD_USD",
+     "ref_period": "2026-10",
+     "value": 58044.39
+    }
+   ],
+   "revised": [],
+   "removed": [],
+   "unchanged": 165
+  },
+  "gold_price": {
+   "summary": "no change",
+   "new": [],
+   "revised": [],
+   "removed": [],
+   "unchanged": 802
+  },
+  "rate_deposit_hh": {
+   "summary": "2 new (2026-09 to 2026-10)",
+   "new": [
+    {
+     "item": "FITD_NC_HH_WA_PA",
+     "ref_period": "2026-09",
+     "value": 18.36447626365145
+    },
+    {
+     "item": "FITD_NC_HH_WA_PA",
+     "ref_period": "2026-10",
+     "value": 18.396922542480567
+    }
+   ],
+   "revised": [],
+   "removed": [],
+   "unchanged": 92
+  },
+  "rate_deposit_firms": {
+   "summary": "2 new (2026-09 to 2026-10)",
+   "new": [
+    {
+     "item": "FITD_NC_B_WA_PA",
+     "ref_period": "2026-09",
+     "value": 15.014908936441358
+    },
+    {
+     "item": "FITD_NC_B_WA_PA",
+     "ref_period": "2026-10",
+     "value": 15.7084591128168
+    }
+   ],
+   "revised": [],
+   "removed": [],
+   "unchanged": 92
+  },
+  "rate_loan_hh": {
+   "summary": "2 new (2026-09 to 2026-10)",
+   "new": [
+    {
+     "item": "FILR_NC_HH_WA_PA",
+     "ref_period": "2026-09",
+     "value": 21.627926164878687
+    },
+    {
+     "item": "FILR_NC_HH_WA_PA",
+     "ref_period": "2026-10",
+     "value": 21.782044980111955
+    }
+   ],
+   "revised": [],
+   "removed": [],
+   "unchanged": 92
+  },
+  "rate_loan_firms": {
+   "summary": "2 new (2026-09 to 2026-10)",
+   "new": [
+    {
+     "item": "FILR_NC_B_WA_PA",
+     "ref_period": "2026-09",
+     "value": 22.26654803317185
+    },
+    {
+     "item": "FILR_NC_B_WA_PA",
+     "ref_period": "2026-10",
+     "value": 21.88362979193607
+    }
+   ],
+   "revised": [],
+   "removed": [],
+   "unchanged": 92
+  },
+  "policy_rate": {
+   "summary": "2 new (2026-09 to 2026-10)",
+   "new": [
+    {
+     "item": "FPOLM_PA",
+     "ref_period": "2026-09",
+     "value": 14.0
+    },
+    {
+     "item": "FPOLM_PA",
+     "ref_period": "2026-10",
+     "value": 14.0
+    }
+   ],
+   "revised": [],
+   "removed": [],
+   "unchanged": 164
+  },
+  "new_small_business": {
+   "summary": "1 new (2026-10)",
+   "new": [
+    {
+     "item": "1700",
+     "ref_period": "2026-10",
+     "value": 73223.0
+    }
+   ],
+   "revised": [],
+   "removed": [],
+   "unchanged": 57
+  },
+  "operating_enterprises": {
+   "summary": "1 new (2026-11)",
+   "new": [
+    {
+     "item": "1700",
+     "ref_period": "2026-11",
+     "value": 559291.0
+    }
+   ],
+   "revised": [],
+   "removed": [],
+   "unchanged": 58
+  },
+  "wages_q": {
+   "summary": "no change",
+   "new": [],
+   "revised": [],
+   "removed": [],
+   "unchanged": 39
+  },
+  "invest_growth_q": {
+   "summary": "no change",
+   "new": [],
+   "revised": [],
+   "removed": [],
+   "unchanged": 27
+  },
+  "invest_nom_q": {
+   "summary": "no change",
+   "new": [],
+   "revised": [],
+   "removed": [],
+   "unchanged": 27
+  },
+  "invest_fdi_q": {
+   "summary": "no change",
+   "new": [],
+   "revised": [],
+   "removed": [],
+   "unchanged": 23
+  },
+  "income_q": {
+   "summary": "no change",
+   "new": [],
+   "revised": [],
+   "removed": [],
+   "unchanged": 27
+  },
+  "gdp_growth_q": {
+   "summary": "4 new (2017Q1 to 2017Q4), 29 revised",
+   "new": [
+    {
+     "item": "1700",
+     "ref_period": "2017Q1",
+     "value": 105.5
+    },
+    {
+     "item": "1700",
+     "ref_period": "2017Q2",
+     "value": 105.9
+    },
+    {
+     "item": "1700",
+     "ref_period": "2017Q3",
+     "value": 104.0
+    },
+    {
+     "item": "1700",
+     "ref_period": "2017Q4",
+     "value": 104.5
+    }
+   ],
+   "revised": [
+    {
+     "item": "1700",
+     "ref_period": "2018Q1",
+     "old": 105.9,
+     "new": 106.0
+    },
+    {
+     "item": "1700",
+     "ref_period": "2018Q2",
+     "old": 106.2,
+     "new": 106.6
+    },
+    {
+     "item": "1700",
+     "ref_period": "2018Q3",
+     "old": 106.0,
+     "new": 106.5
+    },
+    {
+     "item": "1700",
+     "ref_period": "2018Q4",
+     "old": 105.7,
+     "new": 105.5
+    },
+    {
+     "item": "1700",
+     "ref_period": "2019Q1",
+     "old": 106.8,
+     "new": 107.0
+    },
+    {
+     "item": "1700",
+     "ref_period": "2019Q2",
+     "old": 106.8,
+     "new": 106.6
+    },
+    {
+     "item": "1700",
+     "ref_period": "2019Q3",
+     "old": 106.7,
+     "new": 107.2
+    },
+    {
+     "item": "1700",
+     "ref_period": "2019Q4",
+     "old": 106.8,
+     "new": 107.0
+    },
+    {
+     "item": "1700",
+     "ref_period": "2020Q1",
+     "old": 104.9,
+     "new": 104.3
+    },
+    {
+     "item": "1700",
+     "ref_period": "2020Q2",
+     "old": 100.8,
+     "new": 100.0
+    },
+    {
+     "item": "1700",
+     "ref_period": "2020Q4",
+     "old": 101.6,
+     "new": 101.8
+    },
+    {
+     "item": "1700",
+     "ref_period": "2021Q1",
+     "old": 104.8,
+     "new": 105.1
+    },
+    {
+     "item": "1700",
+     "ref_period": "2021Q2",
+     "old": 108.4,
+     "new": 108.9
+    },
+    {
+     "item": "1700",
+     "ref_period": "2021Q3",
+     "old": 108.8,
+     "new": 109.1
+    },
+    {
+     "item": "1700",
+     "ref_period": "2021Q4",
+     "old": 108.2,
+     "new": 108.4
+    },
+    {
+     "item": "1700",
+     "ref_period": "2022Q1",
+     "old": 105.1,
+     "new": 106.0
+    },
+    {
+     "item": "1700",
+     "ref_period": "2022Q2",
+     "old": 104.5,
+     "new": 106.6
+    },
+    {
+     "item": "1700",
+     "ref_period": "2022Q3",
+     "old": 105.3,
+     "new": 106.3
+    },
+    {
+     "item": "1700",
+     "ref_period": "2022Q4",
+     "old": 106.1,
+     "new": 106.4
+    },
+    {
+     "item": "1700",
+     "ref_period": "2023Q1",
+     "old": 106.4,
+     "new": 107.0
+    },
+    {
+     "item": "1700",
+     "ref_period": "2023Q2",
+     "old": 107.1,
+     "new": 106.8
+    },
+    {
+     "item": "1700",
+     "ref_period": "2023Q3",
+     "old": 106.5,
+     "new": 106.6
+    },
+    {
+     "item": "1700",
+     "ref_period": "2023Q4",
+     "old": 106.3,
+     "new": 106.4
+    },
+    {
+     "item": "1700",
+     "ref_period": "2024Q1",
+     "old": 106.4,
+     "new": 106.6
+    },
+    {
+     "item": "1700",
+     "ref_period": "2024Q3",
+     "old": 106.6,
+     "new": 106.1
+    },
+    {
+     "item": "1700",
+     "ref_period": "2025Q1",
+     "old": 106.8,
+     "new": 108.2
+    },
+    {
+     "item": "1700",
+     "ref_period": "2025Q2",
+     "old": 107.2,
+     "new": 107.9
+    },
+    {
+     "item": "1700",
+     "ref_period": "2025Q4",
+     "old": 107.7,
+     "new": 107.8
+    },
+    {
+     "item": "1700",
+     "ref_period": "2026Q1",
+     "old": 108.7,
+     "new": 109.1
+    }
+   ],
+   "removed": [],
+   "unchanged": 6
+  }
+ }
+}
