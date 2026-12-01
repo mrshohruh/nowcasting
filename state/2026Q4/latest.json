@@ -1,8 +1,8 @@
 {
-  "run_date": "2026-11-06",
-  "panel_hash": "2b78ac2e1b27f6aa",
+  "run_date": "2026-12-01",
+  "panel_hash": "59570695cf7a745a",
   "nowcast_table": {
-    "2026Q4": 9.021172722513127
+    "2026Q4": 8.85793604535976
   },
   "dfm_params_path": "dfm_params.npz",
   "panel_sa_path": "panel_sa.parquet",
@@ -12,9 +12,9 @@
   "n_quarterly_vars": 5,
   "em_iterations": 250,
   "nowcast_ytd": {
-    "2026Q4": 8.53089735397845
+    "2026Q4": 8.478564470602358
   },
   "quarter_estimates": {
-    "2026Q4": 9.021172722513127
+    "2026Q4": 8.85793604535976
   }
 }
