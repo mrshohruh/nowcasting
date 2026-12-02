@@ -1,0 +1,64 @@
+{
+ "run_id": "2026-12-03",
+ "vintage_date": "2026-12-03",
+ "trigger": "scheduled",
+ "mode": "catch-up",
+ "previous_run": "2026-12-01",
+ "seeded": [],
+ "started_at": "2026-12-02T22:18:42+00:00",
+ "finished_at": "2026-12-02T22:18:45+00:00",
+ "counts": {
+  "ok": 0,
+  "warn": 0,
+  "fail": 2
+ },
+ "new_points": 0,
+ "revised_points": 0,
+ "removed_points": 0,
+ "series": {
+  "gva_services_q": {
+   "source": "stat_nag_xlsx",
+   "file": "https://stat.uz/img/uploads/download_xlsx/nag_uzbekistan_mcd.xlsx",
+   "url": "https://stat.uz/img/uploads/download_xlsx/nag_uzbekistan_mcd.xlsx",
+   "status": "fail",
+   "messages": [
+    "fail: SourceError: NAG layout changed: NAG layout changed: no quarterly 2018 sheet in ['Annual_2010-2016', 'Annual_2017-2025', 'Quarterly_2017-2026']"
+   ],
+   "seconds": 3.8,
+   "raw": "raw/stat_nag_xlsx/gva_services_q/2026-12-03.xlsx",
+   "sha256": "dbfe5ae896f8eb650c6753b9db01a70aeb455c72050dbb4b3389ed968b655b04",
+   "error": "SourceError: NAG layout changed: NAG layout changed: no quarterly 2018 sheet in ['Annual_2010-2016', 'Annual_2017-2025', 'Quarterly_2017-2026']",
+   "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/nowcasting/nowcasting/nowcast/ingest/adapters.py\", line 340, in parse\n    nag = target.read_nag(raw.content)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/nowcasting/nowcasting/nowcast/transform/target.py\", line 145, in read_nag\n    rows = list(wb[find_quarterly_sheet(wb)].iter_rows(values_only=True))\n                   ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/nowcasting/nowcasting/nowcast/transform/target.py\", line 104, in find_quarterly_sheet\n    raise ValueError(f\"NAG layout changed: no quarterly 2018 sheet in {wb.sheetnames}\")\nValueError: NAG layout changed: no quarterly 2018 sheet in ['Annual_2010-2016', 'Annual_2017-2025', 'Quarterly_2017-2026']\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/nowcasting/nowcasting/nowcast/ingest/run.py\", line 193, in run\n    parsed = a.parse(raw)\n             ^^^^^^^^^^^^\n  File \"/home/runner/work/nowcasting/nowcasting/nowcast/ingest/adapters.py\", line 342, in parse\n    raise SourceError(f\"NAG layout changed: {e}\") from e\nnowcast.ingest.base.SourceError: NAG layout changed: NAG layout changed: no quarterly 2018 sheet in ['Annual_2010-2016', 'Annual_2017-2025', 'Quarterly_2017-2026']\n"
+  },
+  "gdp_nag": {
+   "source": "stat_nag_xlsx",
+   "file": "https://stat.uz/img/uploads/download_xlsx/nag_uzbekistan_mcd.xlsx",
+   "url": "https://stat.uz/img/uploads/download_xlsx/nag_uzbekistan_mcd.xlsx",
+   "status": "fail",
+   "messages": [
+    "fail: SourceError: NAG layout changed: NAG layout changed: no quarterly 2018 sheet in ['Annual_2010-2016', 'Annual_2017-2025', 'Quarterly_2017-2026']"
+   ],
+   "raw": "raw/stat_nag_xlsx/gdp_nag/2026-12-03.xlsx",
+   "sha256": "dbfe5ae896f8eb650c6753b9db01a70aeb455c72050dbb4b3389ed968b655b04",
+   "error": "SourceError: NAG layout changed: NAG layout changed: no quarterly 2018 sheet in ['Annual_2010-2016', 'Annual_2017-2025', 'Quarterly_2017-2026']",
+   "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/nowcasting/nowcasting/nowcast/ingest/adapters.py\", line 340, in parse\n    nag = target.read_nag(raw.content)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/nowcasting/nowcasting/nowcast/transform/target.py\", line 145, in read_nag\n    rows = list(wb[find_quarterly_sheet(wb)].iter_rows(values_only=True))\n                   ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/nowcasting/nowcasting/nowcast/transform/target.py\", line 104, in find_quarterly_sheet\n    raise ValueError(f\"NAG layout changed: no quarterly 2018 sheet in {wb.sheetnames}\")\nValueError: NAG layout changed: no quarterly 2018 sheet in ['Annual_2010-2016', 'Annual_2017-2025', 'Quarterly_2017-2026']\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/nowcasting/nowcasting/nowcast/ingest/run.py\", line 193, in run\n    parsed = a.parse(raw)\n             ^^^^^^^^^^^^\n  File \"/home/runner/work/nowcasting/nowcasting/nowcast/ingest/adapters.py\", line 342, in parse\n    raise SourceError(f\"NAG layout changed: {e}\") from e\nnowcast.ingest.base.SourceError: NAG layout changed: NAG layout changed: no quarterly 2018 sheet in ['Annual_2010-2016', 'Annual_2017-2025', 'Quarterly_2017-2026']\n"
+  }
+ },
+ "sources": {
+  "https://stat.uz/img/uploads/download_xlsx/nag_uzbekistan_mcd.xlsx": {
+   "source": "stat_nag_xlsx",
+   "url": "https://stat.uz/img/uploads/download_xlsx/nag_uzbekistan_mcd.xlsx",
+   "series": [
+    "gva_services_q",
+    "gdp_nag"
+   ],
+   "failed": [
+    "gva_services_q",
+    "gdp_nag"
+   ],
+   "errors": [
+    "SourceError: NAG layout changed: NAG layout changed: no quarterly 2018 sheet in ['Annual_2010-2016', 'Annual_2017-2025', 'Quarterly_2017-2026']"
+   ]
+  }
+ }
+}
