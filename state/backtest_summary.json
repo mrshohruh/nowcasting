@@ -15,7 +15,7 @@
     {
       "model": "ar1",
       "horizon": "forecast",
-      "rmse": 1.5652995810498285,
+      "rmse": 1.565299581049829,
       "mae": 1.3372089056310643,
       "n": 18,
       "ratio_vs_ar1": 1.0,
@@ -28,11 +28,11 @@
       "model": "ar1",
       "horizon": "nowcast_m1",
       "rmse": 1.4417104438698567,
-      "mae": 1.2338924110224483,
+      "mae": 1.2338924110224485,
       "n": 19,
       "ratio_vs_ar1": 1.0,
-      "rmse_ytd": 1.0721328969299104,
-      "mae_ytd": 0.9231495916033111,
+      "rmse_ytd": 1.0721328969299107,
+      "mae_ytd": 0.9231495916033112,
       "n_ytd": 19,
       "ratio_ytd_vs_ar1": 1.0
     },
@@ -63,62 +63,62 @@
     {
       "model": "bridges",
       "horizon": "backcast",
-      "rmse": 1.5925775454721083,
-      "mae": 1.2798488761520426,
+      "rmse": 1.5925775454721116,
+      "mae": 1.2798488761520512,
       "n": 14,
-      "ratio_vs_ar1": 1.2502749554850452,
-      "rmse_ytd": 1.1744081226694485,
-      "mae_ytd": 0.8486773102296263,
+      "ratio_vs_ar1": 1.2502749554850479,
+      "rmse_ytd": 1.1744081226694516,
+      "mae_ytd": 0.8486773102296333,
       "n_ytd": 14,
-      "ratio_ytd_vs_ar1": 1.382027246058206
+      "ratio_ytd_vs_ar1": 1.3820272460582095
     },
     {
       "model": "bridges",
       "horizon": "forecast",
-      "rmse": 2.040327490310172,
-      "mae": 1.4921052764649307,
+      "rmse": 2.0403274903101747,
+      "mae": 1.4921052764649352,
       "n": 18,
-      "ratio_vs_ar1": 1.303474117677683,
-      "rmse_ytd": 1.8827302509615567,
-      "mae_ytd": 1.4088633112666702,
+      "ratio_vs_ar1": 1.3034741176776843,
+      "rmse_ytd": 1.8827302509615578,
+      "mae_ytd": 1.4088633112666757,
       "n_ytd": 18,
-      "ratio_ytd_vs_ar1": 1.4557853400688454
+      "ratio_ytd_vs_ar1": 1.4557853400688463
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m1",
-      "rmse": 1.954555140437237,
-      "mae": 1.424097309251854,
+      "rmse": 1.9545551404372394,
+      "mae": 1.42409730925186,
       "n": 19,
-      "ratio_vs_ar1": 1.3557196236928106,
-      "rmse_ytd": 1.6503720012663612,
-      "mae_ytd": 1.1319931454991918,
+      "ratio_vs_ar1": 1.3557196236928122,
+      "rmse_ytd": 1.6503720012663636,
+      "mae_ytd": 1.131993145499197,
       "n_ytd": 19,
-      "ratio_ytd_vs_ar1": 1.5393352876236317
+      "ratio_ytd_vs_ar1": 1.5393352876236337
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m2",
-      "rmse": 1.3875666142032907,
-      "mae": 1.0788474419218315,
+      "rmse": 1.3875666142032896,
+      "mae": 1.0788474419218306,
       "n": 19,
-      "ratio_vs_ar1": 1.1626340246590359,
-      "rmse_ytd": 0.9145649689543054,
-      "mae_ytd": 0.630396494214529,
+      "ratio_vs_ar1": 1.162634024659035,
+      "rmse_ytd": 0.9145649689543048,
+      "mae_ytd": 0.6303964942145289,
       "n_ytd": 19,
-      "ratio_ytd_vs_ar1": 1.2263029086858659
+      "ratio_ytd_vs_ar1": 1.2263029086858652
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m3",
-      "rmse": 1.8211319447156895,
-      "mae": 1.417717921179408,
+      "rmse": 1.821131944715694,
+      "mae": 1.4177179211794153,
       "n": 19,
-      "ratio_vs_ar1": 1.525915902448871,
-      "rmse_ytd": 1.3181012344126135,
-      "mae_ytd": 0.8683771142510118,
+      "ratio_vs_ar1": 1.5259159024488747,
+      "rmse_ytd": 1.318101234412615,
+      "mae_ytd": 0.868377114251016,
       "n_ytd": 19,
-      "ratio_ytd_vs_ar1": 1.7673882474973504
+      "ratio_ytd_vs_ar1": 1.7673882474973523
     },
     {
       "model": "carry_forward",
@@ -138,7 +138,7 @@
       "rmse": 1.789369610113222,
       "mae": 1.3500209759602468,
       "n": 18,
-      "ratio_vs_ar1": 1.1431483351660467,
+      "ratio_vs_ar1": 1.1431483351660465,
       "rmse_ytd": 1.541738462974472,
       "mae_ytd": 1.1518287607937898,
       "n_ytd": 18,
@@ -154,7 +154,7 @@
       "rmse_ytd": 1.3549471485784166,
       "mae_ytd": 0.8903408316703825,
       "n_ytd": 19,
-      "ratio_ytd_vs_ar1": 1.2637865627091143
+      "ratio_ytd_vs_ar1": 1.263786562709114
     },
     {
       "model": "carry_forward",
@@ -183,302 +183,302 @@
     {
       "model": "dfm",
       "horizon": "backcast",
-      "rmse": 1.0007958110151798,
-      "mae": 0.8121133893034455,
+      "rmse": 1.003138802675668,
+      "mae": 0.8157856264713851,
       "n": 14,
-      "ratio_vs_ar1": 0.7856885472384917,
-      "rmse_ytd": 0.6604918186999403,
-      "mae_ytd": 0.5132257801179426,
+      "ratio_vs_ar1": 0.7875279451393018,
+      "rmse_ytd": 0.662971809037448,
+      "mae_ytd": 0.516221057037764,
       "n_ytd": 14,
-      "ratio_ytd_vs_ar1": 0.7772576429112267
+      "ratio_ytd_vs_ar1": 0.7801760612619156
     },
     {
       "model": "dfm",
       "horizon": "forecast",
-      "rmse": 1.3957386752268082,
-      "mae": 1.1466376804175282,
+      "rmse": 3.2754585879490077,
+      "mae": 2.0311331342272023,
       "n": 18,
-      "ratio_vs_ar1": 0.8916751094322163,
-      "rmse_ytd": 1.076488875993612,
-      "mae_ytd": 0.8912425087171157,
+      "ratio_vs_ar1": 2.0925442181184217,
+      "rmse_ytd": 1.522599990314062,
+      "mae_ytd": 1.1970733455022158,
       "n_ytd": 18,
-      "ratio_ytd_vs_ar1": 0.8323745388476732
+      "ratio_ytd_vs_ar1": 1.1773214689444311
     },
     {
       "model": "dfm",
       "horizon": "nowcast_m1",
-      "rmse": 1.2800212726608908,
-      "mae": 1.007399177984978,
+      "rmse": 1.287965865013851,
+      "mae": 1.0162396216633791,
       "n": 19,
-      "ratio_vs_ar1": 0.8878490671296256,
-      "rmse_ytd": 0.8648343507666629,
-      "mae_ytd": 0.658431108009311,
+      "ratio_vs_ar1": 0.8933595996965087,
+      "rmse_ytd": 0.8751067304488734,
+      "mae_ytd": 0.6663972660053712,
       "n_ytd": 19,
-      "ratio_ytd_vs_ar1": 0.8066484605062917
+      "ratio_ytd_vs_ar1": 0.8162297164416572
     },
     {
       "model": "dfm",
       "horizon": "nowcast_m2",
-      "rmse": 1.050357626905459,
-      "mae": 0.8334388167405291,
+      "rmse": 1.0392189048359544,
+      "mae": 0.8284529292113105,
       "n": 19,
-      "ratio_vs_ar1": 0.880088568433583,
-      "rmse_ytd": 0.6094147695261579,
-      "mae_ytd": 0.4590015920710939,
+      "ratio_vs_ar1": 0.8707554977639183,
+      "rmse_ytd": 0.6071489728306423,
+      "mae_ytd": 0.4575016320422975,
       "n_ytd": 19,
-      "ratio_ytd_vs_ar1": 0.817139437694112
+      "ratio_ytd_vs_ar1": 0.8141013232106996
     },
     {
       "model": "dfm",
       "horizon": "nowcast_m3",
-      "rmse": 1.0636522169006384,
-      "mae": 0.8428669039102108,
+      "rmse": 1.0642629127324275,
+      "mae": 0.8465072115759966,
       "n": 19,
-      "ratio_vs_ar1": 0.8912280283442424,
-      "rmse_ytd": 0.6067703163393786,
-      "mae_ytd": 0.463432525563644,
+      "ratio_vs_ar1": 0.8917397268425254,
+      "rmse_ytd": 0.6076368751861054,
+      "mae_ytd": 0.4636734328739702,
       "n_ytd": 19,
-      "ratio_ytd_vs_ar1": 0.8135935981475362
+      "ratio_ytd_vs_ar1": 0.814755531602634
     },
     {
       "model": "midas",
       "horizon": "backcast",
-      "rmse": 2.4794070156547146,
-      "mae": 1.649385117370065,
+      "rmse": 2.479407015654711,
+      "mae": 1.6493851173700627,
       "n": 14,
-      "ratio_vs_ar1": 1.946492655846188,
-      "rmse_ytd": 1.478139698994003,
-      "mae_ytd": 1.0013318973022831,
+      "ratio_vs_ar1": 1.9464926558461852,
+      "rmse_ytd": 1.4781396989939974,
+      "mae_ytd": 1.0013318973022816,
       "n_ytd": 14,
-      "ratio_ytd_vs_ar1": 1.7394543668913014
+      "ratio_ytd_vs_ar1": 1.7394543668912947
     },
     {
       "model": "midas",
       "horizon": "forecast",
-      "rmse": 2.5997395251455218,
-      "mae": 1.8091754161144362,
+      "rmse": 2.599739525145521,
+      "mae": 1.8091754161144356,
       "n": 18,
-      "ratio_vs_ar1": 1.6608574848029451,
-      "rmse_ytd": 2.542451367829633,
-      "mae_ytd": 1.7148702493491346,
+      "ratio_vs_ar1": 1.660857484802944,
+      "rmse_ytd": 2.5424513678296314,
+      "mae_ytd": 1.7148702493491335,
       "n_ytd": 18,
-      "ratio_ytd_vs_ar1": 1.965902139849316
+      "ratio_ytd_vs_ar1": 1.9659021398493146
     },
     {
       "model": "midas",
       "horizon": "nowcast_m1",
-      "rmse": 2.622806459635128,
-      "mae": 1.7684449613035702,
+      "rmse": 2.6228064596351253,
+      "mae": 1.7684449613035695,
       "n": 19,
-      "ratio_vs_ar1": 1.8192324754164637,
-      "rmse_ytd": 1.9991597070440148,
-      "mae_ytd": 1.3871516534602613,
+      "ratio_vs_ar1": 1.8192324754164617,
+      "rmse_ytd": 1.9991597070440126,
+      "mae_ytd": 1.3871516534602601,
       "n_ytd": 19,
-      "ratio_ytd_vs_ar1": 1.8646566230442865
+      "ratio_ytd_vs_ar1": 1.864656623044284
     },
     {
       "model": "midas",
       "horizon": "nowcast_m2",
-      "rmse": 1.3090640505641535,
-      "mae": 1.0665819737304103,
+      "rmse": 1.3090640505641513,
+      "mae": 1.0665819737304085,
       "n": 19,
-      "ratio_vs_ar1": 1.0968571815326773,
-      "rmse_ytd": 0.7744036613256401,
-      "mae_ytd": 0.6067566675332562,
+      "ratio_vs_ar1": 1.0968571815326755,
+      "rmse_ytd": 0.7744036613256402,
+      "mae_ytd": 0.6067566675332561,
       "n_ytd": 19,
-      "ratio_ytd_vs_ar1": 1.0383663212756014
+      "ratio_ytd_vs_ar1": 1.0383663212756016
     },
     {
       "model": "midas",
       "horizon": "nowcast_m3",
-      "rmse": 1.9120783198814584,
-      "mae": 1.37787006535532,
+      "rmse": 1.9120783198814426,
+      "mae": 1.3778700653553126,
       "n": 19,
-      "ratio_vs_ar1": 1.6021193431376197,
-      "rmse_ytd": 1.2534405651898854,
-      "mae_ytd": 0.8162225874683013,
+      "ratio_vs_ar1": 1.6021193431376066,
+      "rmse_ytd": 1.253440565189878,
+      "mae_ytd": 0.8162225874682972,
       "n_ytd": 19,
-      "ratio_ytd_vs_ar1": 1.6806873903279917
+      "ratio_ytd_vs_ar1": 1.6806873903279815
     },
     {
       "model": "combo_equal",
       "horizon": "backcast",
-      "rmse": 1.4302793862218948,
-      "mae": 1.1202198768559006,
+      "rmse": 1.43094430718539,
+      "mae": 1.121489708856341,
       "n": 14,
-      "ratio_vs_ar1": 1.1228605483129839,
-      "rmse_ytd": 0.8881357829307749,
-      "mae_ytd": 0.6887402477532952,
+      "ratio_vs_ar1": 1.1233825536811988,
+      "rmse_ytd": 0.8889043251249583,
+      "mae_ytd": 0.6897557784060275,
       "n_ytd": 14,
-      "ratio_ytd_vs_ar1": 1.0451459135173589
+      "ratio_ytd_vs_ar1": 1.046050323348664
     },
     {
       "model": "combo_equal",
       "horizon": "forecast",
-      "rmse": 1.717482458058802,
-      "mae": 1.2695721415733194,
+      "rmse": 1.860804802799555,
+      "mae": 1.4546640584510457,
       "n": 18,
-      "ratio_vs_ar1": 1.0972228440174412,
-      "rmse_ytd": 1.5552085080029254,
-      "mae_ytd": 1.1818350707903014,
+      "ratio_vs_ar1": 1.1887850896577472,
+      "rmse_ytd": 1.5144938976373257,
+      "mae_ytd": 1.1454981940348439,
       "n_ytd": 18,
-      "ratio_ytd_vs_ar1": 1.2025353847396327
+      "ratio_ytd_vs_ar1": 1.1710535870330394
     },
     {
       "model": "combo_equal",
       "horizon": "nowcast_m1",
-      "rmse": 1.66948309417081,
-      "mae": 1.1921179623150404,
+      "rmse": 1.6705664229145134,
+      "mae": 1.193920985384838,
       "n": 19,
-      "ratio_vs_ar1": 1.1579877923957902,
-      "rmse_ytd": 1.2429475973909525,
-      "mae_ytd": 0.8831399832236015,
+      "ratio_vs_ar1": 1.158739211481578,
+      "rmse_ytd": 1.2442139339828038,
+      "mae_ytd": 0.8849390071582222,
       "n_ytd": 19,
-      "ratio_ytd_vs_ar1": 1.1593223199756073
+      "ratio_ytd_vs_ar1": 1.1605034576829543
     },
     {
       "model": "combo_equal",
       "horizon": "nowcast_m2",
-      "rmse": 1.1725316414874838,
-      "mae": 0.9229972625733789,
+      "rmse": 1.1696217041431378,
+      "mae": 0.9212389027543444,
       "n": 19,
-      "ratio_vs_ar1": 0.9824574672152889,
-      "rmse_ytd": 0.7008054492123026,
-      "mae_ytd": 0.5210051928032636,
+      "ratio_vs_ar1": 0.9800192475784572,
+      "rmse_ytd": 0.7007327611945364,
+      "mae_ytd": 0.5206009044724669,
       "n_ytd": 19,
-      "ratio_ytd_vs_ar1": 0.9396814769480745
+      "ratio_ytd_vs_ar1": 0.939584012546267
     },
     {
       "model": "combo_equal",
       "horizon": "nowcast_m3",
-      "rmse": 1.2987287750986718,
-      "mae": 1.0891744983840814,
+      "rmse": 1.2983866421680152,
+      "mae": 1.090023130490841,
       "n": 19,
-      "ratio_vs_ar1": 1.0881973141162995,
-      "rmse_ytd": 0.7905082765235394,
-      "mae_ytd": 0.6183460199280918,
+      "ratio_vs_ar1": 1.0879106429164696,
+      "rmse_ytd": 0.7896823446538712,
+      "mae_ytd": 0.618289938282336,
       "n_ytd": 19,
-      "ratio_ytd_vs_ar1": 1.059960343713429
+      "ratio_ytd_vs_ar1": 1.0588528853167791
     },
     {
       "model": "combo_fixed_weights",
       "horizon": "backcast",
-      "rmse": 1.1318776552578158,
-      "mae": 0.9802914490004317,
+      "rmse": 1.1332822073946358,
+      "mae": 0.9825771466012164,
       "n": 14,
-      "ratio_vs_ar1": 0.8885961560022306,
-      "rmse_ytd": 0.698065264792694,
-      "mae_ytd": 0.6105832442729632,
+      "ratio_vs_ar1": 0.8896988190187549,
+      "rmse_ytd": 0.6996840895149123,
+      "mae_ytd": 0.6124111994478699,
       "n_ytd": 14,
-      "ratio_ytd_vs_ar1": 0.8214735549320434
+      "ratio_ytd_vs_ar1": 0.8233785654897131
     },
     {
       "model": "combo_fixed_weights",
       "horizon": "forecast",
-      "rmse": 1.4720198774865971,
-      "mae": 1.1462825586456473,
+      "rmse": 2.1972822132287018,
+      "mae": 1.629219749868294,
       "n": 18,
-      "ratio_vs_ar1": 0.9404077630298286,
-      "rmse_ytd": 1.241594447931217,
-      "mae_ytd": 1.0347235390134626,
+      "ratio_vs_ar1": 1.403745480948132,
+      "rmse_ytd": 1.2980185977276577,
+      "mae_ytd": 1.1053050422374988,
       "n_ytd": 18,
-      "ratio_ytd_vs_ar1": 0.9600392805533374
+      "ratio_ytd_vs_ar1": 1.0036681806878922
     },
     {
       "model": "combo_fixed_weights",
       "horizon": "nowcast_m1",
-      "rmse": 1.3924040794288637,
-      "mae": 1.0855465090247867,
+      "rmse": 1.3955620188381193,
+      "mae": 1.0908502809290948,
       "n": 19,
-      "ratio_vs_ar1": 0.965800092070746,
-      "rmse_ytd": 0.9725002589869176,
-      "mae_ytd": 0.7703530460683257,
+      "ratio_vs_ar1": 0.9679905037603354,
+      "rmse_ytd": 0.976446570262719,
+      "mae_ytd": 0.7756496195290792,
       "n_ytd": 19,
-      "ratio_ytd_vs_ar1": 0.9070706269453215
+      "ratio_ytd_vs_ar1": 0.9107514311507531
     },
     {
       "model": "combo_fixed_weights",
       "horizon": "nowcast_m2",
-      "rmse": 1.0988275826176124,
-      "mae": 0.8710707991491592,
+      "rmse": 1.0929205114465066,
+      "mae": 0.8679057514749023,
       "n": 19,
-      "ratio_vs_ar1": 0.9207012634262645,
-      "rmse_ytd": 0.6355098498640144,
-      "mae_ytd": 0.48513368602186624,
+      "ratio_vs_ar1": 0.9157517627253173,
+      "rmse_ytd": 0.6349025024138301,
+      "mae_ytd": 0.48440596702644056,
       "n_ytd": 19,
-      "ratio_ytd_vs_ar1": 0.8521292678395782
+      "ratio_ytd_vs_ar1": 0.8513149003861696
     },
     {
       "model": "combo_fixed_weights",
       "horizon": "nowcast_m3",
-      "rmse": 1.1303208472743214,
-      "mae": 0.961103598313512,
+      "rmse": 1.1300342722737584,
+      "mae": 0.96263113610568,
       "n": 19,
-      "ratio_vs_ar1": 0.9470892873688161,
-      "rmse_ytd": 0.6624360117412676,
-      "mae_ytd": 0.540842353290258,
+      "ratio_vs_ar1": 0.9468491678366361,
+      "rmse_ytd": 0.6615621624192557,
+      "mae_ytd": 0.5407414063278945,
       "n_ytd": 19,
-      "ratio_ytd_vs_ar1": 0.8882334613640428
+      "ratio_ytd_vs_ar1": 0.8870617524076395
     },
     {
       "model": "combo_inverse_mse",
       "horizon": "backcast",
-      "rmse": 1.076519603383692,
-      "mae": 0.9162306313882257,
+      "rmse": 1.3288467974553737,
+      "mae": 0.9975098524428231,
       "n": 14,
-      "ratio_vs_ar1": 0.8451365542770654,
-      "rmse_ytd": 0.6319943647395538,
-      "mae_ytd": 0.5518772692570304,
+      "ratio_vs_ar1": 1.043229496270742,
+      "rmse_ytd": 0.6659612248898905,
+      "mae_ytd": 0.5544626978358476,
       "n_ytd": 14,
-      "ratio_ytd_vs_ar1": 0.7437222329831836
+      "ratio_ytd_vs_ar1": 0.7836939645172873
     },
     {
       "model": "combo_inverse_mse",
       "horizon": "forecast",
-      "rmse": 1.5944674754107862,
-      "mae": 1.2282836318052595,
+      "rmse": 2.277818871162958,
+      "mae": 1.656493232650816,
       "n": 18,
-      "ratio_vs_ar1": 1.018634065142594,
-      "rmse_ytd": 1.346197557674459,
-      "mae_ytd": 1.0684354187672076,
+      "ratio_vs_ar1": 1.4551967551382403,
+      "rmse_ytd": 1.5151368318706837,
+      "mae_ytd": 1.1492436915596735,
       "n_ytd": 18,
-      "ratio_ytd_vs_ar1": 1.0409216446689886
+      "ratio_ytd_vs_ar1": 1.1715507236945835
     },
     {
       "model": "combo_inverse_mse",
       "horizon": "nowcast_m1",
-      "rmse": 1.4426806776318677,
-      "mae": 1.1239445114217175,
+      "rmse": 1.5651056091982125,
+      "mae": 1.1267406309574561,
       "n": 19,
-      "ratio_vs_ar1": 1.0006729740816795,
-      "rmse_ytd": 1.0578815612727097,
-      "mae_ytd": 0.8029336668265569,
+      "ratio_vs_ar1": 1.0855894232111802,
+      "rmse_ytd": 1.1013127517542614,
+      "mae_ytd": 0.8078609520316296,
       "n_ytd": 19,
-      "ratio_ytd_vs_ar1": 0.9867074914891523
+      "ratio_ytd_vs_ar1": 1.0272166397541838
     },
     {
       "model": "combo_inverse_mse",
       "horizon": "nowcast_m2",
-      "rmse": 1.0576703296360999,
-      "mae": 0.8244804348526351,
+      "rmse": 1.079794442553236,
+      "mae": 0.8332675562609889,
       "n": 19,
-      "ratio_vs_ar1": 0.8862158396721906,
-      "rmse_ytd": 0.5905221204466257,
-      "mae_ytd": 0.4473125481420798,
+      "ratio_vs_ar1": 0.9047535056693147,
+      "rmse_ytd": 0.588938555446811,
+      "mae_ytd": 0.44443477801387676,
       "n_ytd": 19,
-      "ratio_ytd_vs_ar1": 0.7918070542052695
+      "ratio_ytd_vs_ar1": 0.7896837164093924
     },
     {
       "model": "combo_inverse_mse",
       "horizon": "nowcast_m3",
-      "rmse": 1.1080902171684524,
-      "mae": 0.9279290969957928,
+      "rmse": 1.2558726883675808,
+      "mae": 1.0258700989635448,
       "n": 19,
-      "ratio_vs_ar1": 0.9284623712365531,
-      "rmse_ytd": 0.6138625078650591,
-      "mae_ytd": 0.5065606774288499,
+      "ratio_vs_ar1": 1.052288447408726,
+      "rmse_ytd": 0.6347785329040346,
+      "mae_ytd": 0.5355835351583957,
       "n_ytd": 19,
-      "ratio_ytd_vs_ar1": 0.8231032288376811
+      "ratio_ytd_vs_ar1": 0.8511486747208412
     }
   ],
   "errors": [
@@ -486,7 +486,7 @@
       "model": "ar1",
       "horizon": "nowcast_m1",
       "target_quarter": "2022Q1",
-      "error": 1.7757475865636572
+      "error": 1.7757475865636607
     },
     {
       "model": "carry_forward",
@@ -498,13 +498,13 @@
       "model": "dfm",
       "horizon": "nowcast_m1",
       "target_quarter": "2022Q1",
-      "error": 0.28829833449263464
+      "error": 0.2882983344925458
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m1",
       "target_quarter": "2022Q1",
-      "error": 4.434130890316709
+      "error": 4.434130890316711
     },
     {
       "model": "midas",
@@ -516,7 +516,7 @@
       "model": "ar1",
       "horizon": "forecast",
       "target_quarter": "2022Q2",
-      "error": 2.2050400749018086
+      "error": 2.205040074901812
     },
     {
       "model": "carry_forward",
@@ -528,7 +528,7 @@
       "model": "dfm",
       "horizon": "forecast",
       "target_quarter": "2022Q2",
-      "error": 1.4646882827875372
+      "error": 1.5174511408623212
     },
     {
       "model": "bridges",
@@ -558,19 +558,19 @@
       "model": "dfm",
       "horizon": "nowcast_m2",
       "target_quarter": "2022Q1",
-      "error": 0.172149332499397
+      "error": 0.18912282562110505
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m2",
       "target_quarter": "2022Q1",
-      "error": 2.7474261720606252
+      "error": 2.7474261720606235
     },
     {
       "model": "midas",
       "horizon": "nowcast_m2",
       "target_quarter": "2022Q1",
-      "error": 2.0289951558326225
+      "error": 2.028995155832627
     },
     {
       "model": "ar1",
@@ -588,19 +588,19 @@
       "model": "dfm",
       "horizon": "nowcast_m3",
       "target_quarter": "2022Q1",
-      "error": 0.16248307177772237
+      "error": 0.16248307176073595
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m3",
       "target_quarter": "2022Q1",
-      "error": 2.1329953570190083
+      "error": 2.1329953570190066
     },
     {
       "model": "midas",
       "horizon": "nowcast_m3",
       "target_quarter": "2022Q1",
-      "error": 4.1662660019929465
+      "error": 4.166266001992927
     },
     {
       "model": "ar1",
@@ -618,19 +618,19 @@
       "model": "dfm",
       "horizon": "nowcast_m1",
       "target_quarter": "2022Q2",
-      "error": 1.4461544500824228
+      "error": 1.4651116476989543
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m1",
       "target_quarter": "2022Q2",
-      "error": 2.4538631009144094
+      "error": 2.4538631009144067
     },
     {
       "model": "midas",
       "horizon": "nowcast_m1",
       "target_quarter": "2022Q2",
-      "error": 5.060665291508684
+      "error": 5.060665291508656
     },
     {
       "model": "ar1",
@@ -648,19 +648,19 @@
       "model": "dfm",
       "horizon": "forecast",
       "target_quarter": "2022Q3",
-      "error": -0.5289280842190092
+      "error": -0.5289280842197863
     },
     {
       "model": "bridges",
       "horizon": "forecast",
       "target_quarter": "2022Q3",
-      "error": -0.03853670122341768
+      "error": -0.03853670122341857
     },
     {
       "model": "midas",
       "horizon": "forecast",
       "target_quarter": "2022Q3",
-      "error": 2.68849237392881
+      "error": 2.6884923739287814
     },
     {
       "model": "ar1",
@@ -678,19 +678,19 @@
       "model": "dfm",
       "horizon": "backcast",
       "target_quarter": "2022Q1",
-      "error": 0.09989802717457508
+      "error": 0.11152393036827668
     },
     {
       "model": "bridges",
       "horizon": "backcast",
       "target_quarter": "2022Q1",
-      "error": 1.6400031499692718
+      "error": 1.6400031499692709
     },
     {
       "model": "midas",
       "horizon": "backcast",
       "target_quarter": "2022Q1",
-      "error": 4.1426524748072495
+      "error": 4.142652474807221
     },
     {
       "model": "ar1",
@@ -708,19 +708,19 @@
       "model": "dfm",
       "horizon": "nowcast_m2",
       "target_quarter": "2022Q2",
-      "error": 1.2002985208708425
+      "error": 1.20029852086709
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m2",
       "target_quarter": "2022Q2",
-      "error": 1.3363847788471368
+      "error": 1.336384778847136
     },
     {
       "model": "midas",
       "horizon": "nowcast_m2",
       "target_quarter": "2022Q2",
-      "error": 1.5952924729130604
+      "error": 1.5952924729130569
     },
     {
       "model": "ar1",
@@ -738,7 +738,7 @@
       "model": "dfm",
       "horizon": "nowcast_m3",
       "target_quarter": "2022Q2",
-      "error": 1.1849692551435052
+      "error": 1.173583887578574
     },
     {
       "model": "bridges",
@@ -750,7 +750,7 @@
       "model": "midas",
       "horizon": "nowcast_m3",
       "target_quarter": "2022Q2",
-      "error": 1.947151935492922
+      "error": 1.9471519354929185
     },
     {
       "model": "ar1",
@@ -768,19 +768,19 @@
       "model": "dfm",
       "horizon": "nowcast_m1",
       "target_quarter": "2022Q3",
-      "error": -0.87893105739421
+      "error": -0.8789310573687414
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m1",
       "target_quarter": "2022Q3",
-      "error": -1.189286331224185
+      "error": -1.189286331224186
     },
     {
       "model": "midas",
       "horizon": "nowcast_m1",
       "target_quarter": "2022Q3",
-      "error": -0.7726315560496522
+      "error": -0.7726315560496566
     },
     {
       "model": "ar1",
@@ -798,19 +798,19 @@
       "model": "dfm",
       "horizon": "forecast",
       "target_quarter": "2022Q4",
-      "error": -1.7776389291361543
+      "error": -1.7776389291303145
     },
     {
       "model": "bridges",
       "horizon": "forecast",
       "target_quarter": "2022Q4",
-      "error": -2.3286992855522026
+      "error": -2.3286992855522035
     },
     {
       "model": "midas",
       "horizon": "forecast",
       "target_quarter": "2022Q4",
-      "error": -1.964914216897518
+      "error": -1.9649142168975224
     },
     {
       "model": "ar1",
@@ -828,19 +828,19 @@
       "model": "dfm",
       "horizon": "backcast",
       "target_quarter": "2022Q2",
-      "error": 1.191769859229371
+      "error": 1.1917698592522417
     },
     {
       "model": "bridges",
       "horizon": "backcast",
       "target_quarter": "2022Q2",
-      "error": 1.0591530723703464
+      "error": 1.0591530723703455
     },
     {
       "model": "midas",
       "horizon": "backcast",
       "target_quarter": "2022Q2",
-      "error": 1.599541361530222
+      "error": 1.5995413615302176
     },
     {
       "model": "ar1",
@@ -858,19 +858,19 @@
       "model": "dfm",
       "horizon": "nowcast_m2",
       "target_quarter": "2022Q3",
-      "error": -1.5423383746838537
+      "error": -1.5348783463008875
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m2",
       "target_quarter": "2022Q3",
-      "error": -2.0557087614816805
+      "error": -2.0557087614816822
     },
     {
       "model": "midas",
       "horizon": "nowcast_m2",
       "target_quarter": "2022Q3",
-      "error": -2.2550091973453217
+      "error": -2.255009197345321
     },
     {
       "model": "ar1",
@@ -888,19 +888,19 @@
       "model": "dfm",
       "horizon": "nowcast_m3",
       "target_quarter": "2022Q3",
-      "error": -1.5580816347567739
+      "error": -1.5506475350965987
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m3",
       "target_quarter": "2022Q3",
-      "error": 0.0637931475923521
+      "error": 0.06379314759235033
     },
     {
       "model": "midas",
       "horizon": "nowcast_m3",
       "target_quarter": "2022Q3",
-      "error": -1.816984665488393
+      "error": -1.816984665488392
     },
     {
       "model": "ar1",
@@ -918,13 +918,13 @@
       "model": "dfm",
       "horizon": "nowcast_m1",
       "target_quarter": "2022Q4",
-      "error": -2.70944021241361
+      "error": -2.709440212413477
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m1",
       "target_quarter": "2022Q4",
-      "error": -1.7833090969306564
+      "error": -1.7833090969306573
     },
     {
       "model": "midas",
@@ -948,13 +948,13 @@
       "model": "dfm",
       "horizon": "forecast",
       "target_quarter": "2023Q1",
-      "error": -1.0119540812318277
+      "error": -1.033765080624474
     },
     {
       "model": "bridges",
       "horizon": "forecast",
       "target_quarter": "2023Q1",
-      "error": -0.4571468512396111
+      "error": -0.45714685123961196
     },
     {
       "model": "midas",
@@ -978,13 +978,13 @@
       "model": "dfm",
       "horizon": "backcast",
       "target_quarter": "2022Q3",
-      "error": -1.537015691885939
+      "error": -1.537015691885828
     },
     {
       "model": "bridges",
       "horizon": "backcast",
       "target_quarter": "2022Q3",
-      "error": -0.7307168305748561
+      "error": -0.7307168305748579
     },
     {
       "model": "midas",
@@ -1008,13 +1008,13 @@
       "model": "dfm",
       "horizon": "nowcast_m2",
       "target_quarter": "2022Q4",
-      "error": -2.372275570105014
+      "error": -2.2917455034238525
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m2",
       "target_quarter": "2022Q4",
-      "error": -2.266160164595872
+      "error": -2.266160164595873
     },
     {
       "model": "midas",
@@ -1038,19 +1038,19 @@
       "model": "dfm",
       "horizon": "nowcast_m3",
       "target_quarter": "2022Q4",
-      "error": -2.415347082965507
+      "error": -2.399050183567269
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m3",
       "target_quarter": "2022Q4",
-      "error": -2.782889814939696
+      "error": -2.782889814939697
     },
     {
       "model": "midas",
       "horizon": "nowcast_m3",
       "target_quarter": "2022Q4",
-      "error": -0.7062078789047286
+      "error": -0.7062078789047312
     },
     {
       "model": "ar1",
@@ -1068,19 +1068,19 @@
       "model": "dfm",
       "horizon": "nowcast_m1",
       "target_quarter": "2023Q1",
-      "error": -1.0795637405690588
+      "error": -1.144147685066235
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m1",
       "target_quarter": "2023Q1",
-      "error": -1.4321783768871468
+      "error": -1.4321783768871477
     },
     {
       "model": "midas",
       "horizon": "nowcast_m1",
       "target_quarter": "2023Q1",
-      "error": 0.5397435192693205
+      "error": 0.5397435192693187
     },
     {
       "model": "ar1",
@@ -1098,19 +1098,19 @@
       "model": "dfm",
       "horizon": "forecast",
       "target_quarter": "2023Q2",
-      "error": -2.0259179054272565
+      "error": -2.0285481465936357
     },
     {
       "model": "bridges",
       "horizon": "forecast",
       "target_quarter": "2023Q2",
-      "error": -2.468165698411375
+      "error": -2.4681656984113767
     },
     {
       "model": "midas",
       "horizon": "forecast",
       "target_quarter": "2023Q2",
-      "error": -0.5801402599352787
+      "error": -0.5801402599352805
     },
     {
       "model": "ar1",
@@ -1128,13 +1128,13 @@
       "model": "dfm",
       "horizon": "nowcast_m2",
       "target_quarter": "2023Q1",
-      "error": -0.17291304869877777
+      "error": -0.16691681436909178
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m2",
       "target_quarter": "2023Q1",
-      "error": -0.029974109983475827
+      "error": -0.029974109983477604
     },
     {
       "model": "midas",
@@ -1158,19 +1158,19 @@
       "model": "dfm",
       "horizon": "nowcast_m3",
       "target_quarter": "2023Q1",
-      "error": -0.2924987509894921
+      "error": -0.241434624212558
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m3",
       "target_quarter": "2023Q1",
-      "error": -4.51951562113071
+      "error": -4.519515621130711
     },
     {
       "model": "midas",
       "horizon": "nowcast_m3",
       "target_quarter": "2023Q1",
-      "error": 1.715916271028327
+      "error": 1.7159162710283233
     },
     {
       "model": "ar1",
@@ -1188,13 +1188,13 @@
       "model": "dfm",
       "horizon": "nowcast_m1",
       "target_quarter": "2023Q2",
-      "error": -1.1572205492065741
+      "error": -1.1572205492081062
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m1",
       "target_quarter": "2023Q2",
-      "error": -4.688583095636384
+      "error": -4.6885830956363845
     },
     {
       "model": "midas",
@@ -1218,13 +1218,13 @@
       "model": "dfm",
       "horizon": "forecast",
       "target_quarter": "2023Q3",
-      "error": 0.4068868403704995
+      "error": 11.192199988464669
     },
     {
       "model": "bridges",
       "horizon": "forecast",
       "target_quarter": "2023Q3",
-      "error": -2.838833364867827
+      "error": -2.8388333648678272
     },
     {
       "model": "midas",
@@ -1248,13 +1248,13 @@
       "model": "dfm",
       "horizon": "backcast",
       "target_quarter": "2023Q1",
-      "error": -0.2637597552949149
+      "error": -0.2637597552953146
     },
     {
       "model": "bridges",
       "horizon": "backcast",
       "target_quarter": "2023Q1",
-      "error": -3.4170313542900215
+      "error": -3.417031354290022
     },
     {
       "model": "midas",
@@ -1278,7 +1278,7 @@
       "model": "dfm",
       "horizon": "nowcast_m2",
       "target_quarter": "2023Q2",
-      "error": -0.720668732606013
+      "error": -0.7206687326017276
     },
     {
       "model": "bridges",
@@ -1290,7 +1290,7 @@
       "model": "midas",
       "horizon": "nowcast_m2",
       "target_quarter": "2023Q2",
-      "error": -1.4439648343377272
+      "error": -1.443964834337728
     },
     {
       "model": "ar1",
@@ -1308,13 +1308,13 @@
       "model": "dfm",
       "horizon": "nowcast_m3",
       "target_quarter": "2023Q2",
-      "error": -0.9266410843923341
+      "error": -0.9266410843923785
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m3",
       "target_quarter": "2023Q2",
-      "error": -1.7792864894455631
+      "error": -1.7792864894455622
     },
     {
       "model": "midas",
@@ -1338,13 +1338,13 @@
       "model": "dfm",
       "horizon": "nowcast_m1",
       "target_quarter": "2023Q3",
-      "error": 0.9183779181223573
+      "error": 0.9003035701932482
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m1",
       "target_quarter": "2023Q3",
-      "error": 0.21113601933202464
+      "error": 0.21113601933202641
     },
     {
       "model": "midas",
@@ -1368,13 +1368,13 @@
       "model": "dfm",
       "horizon": "forecast",
       "target_quarter": "2023Q4",
-      "error": 0.9554585846969941
+      "error": 0.9554585846988148
     },
     {
       "model": "bridges",
       "horizon": "forecast",
       "target_quarter": "2023Q4",
-      "error": -0.02271720386404219
+      "error": -0.022717203864041302
     },
     {
       "model": "midas",
@@ -1398,7 +1398,7 @@
       "model": "dfm",
       "horizon": "backcast",
       "target_quarter": "2023Q2",
-      "error": -0.8987597680681487
+      "error": -0.9026001709784532
     },
     {
       "model": "bridges",
@@ -1428,19 +1428,19 @@
       "model": "dfm",
       "horizon": "nowcast_m2",
       "target_quarter": "2023Q3",
-      "error": 0.616678330912066
+      "error": 0.6166783309089796
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m2",
       "target_quarter": "2023Q3",
-      "error": 0.5835658235905052
+      "error": 0.5835658235905061
     },
     {
       "model": "midas",
       "horizon": "nowcast_m2",
       "target_quarter": "2023Q3",
-      "error": 0.7079054904748512
+      "error": 0.7079054904748503
     },
     {
       "model": "ar1",
@@ -1458,13 +1458,13 @@
       "model": "dfm",
       "horizon": "nowcast_m3",
       "target_quarter": "2023Q3",
-      "error": 0.6366141843935225
+      "error": 0.6275582793550871
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m3",
       "target_quarter": "2023Q3",
-      "error": 0.629850569201408
+      "error": 0.6298505692014089
     },
     {
       "model": "midas",
@@ -1488,19 +1488,19 @@
       "model": "dfm",
       "horizon": "nowcast_m1",
       "target_quarter": "2023Q4",
-      "error": 0.25181942486841
+      "error": 0.2783076141678329
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m1",
       "target_quarter": "2023Q4",
-      "error": 0.40525602826653806
+      "error": 0.40525602826653895
     },
     {
       "model": "midas",
       "horizon": "nowcast_m1",
       "target_quarter": "2023Q4",
-      "error": -0.5350501944190658
+      "error": -0.535050194419064
     },
     {
       "model": "ar1",
@@ -1518,19 +1518,19 @@
       "model": "dfm",
       "horizon": "forecast",
       "target_quarter": "2024Q1",
-      "error": -0.3598768267441663
+      "error": -0.5322652971724748
     },
     {
       "model": "bridges",
       "horizon": "forecast",
       "target_quarter": "2024Q1",
-      "error": -0.3710378061884798
+      "error": -0.3710378061884789
     },
     {
       "model": "midas",
       "horizon": "forecast",
       "target_quarter": "2024Q1",
-      "error": -1.142723806102973
+      "error": -1.1427238061029712
     },
     {
       "model": "ar1",
@@ -1548,7 +1548,7 @@
       "model": "dfm",
       "horizon": "backcast",
       "target_quarter": "2023Q3",
-      "error": 0.5367420006684309
+      "error": 0.5470191702405236
     },
     {
       "model": "bridges",
@@ -1560,7 +1560,7 @@
       "model": "midas",
       "horizon": "backcast",
       "target_quarter": "2023Q3",
-      "error": -0.3650400928828734
+      "error": -0.36504009288287165
     },
     {
       "model": "ar1",
@@ -1578,19 +1578,19 @@
       "model": "dfm",
       "horizon": "nowcast_m2",
       "target_quarter": "2023Q4",
-      "error": 0.6573309001258352
+      "error": 0.6573309001257686
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m2",
       "target_quarter": "2023Q4",
-      "error": 0.2747039814391501
+      "error": 0.274703981439151
     },
     {
       "model": "midas",
       "horizon": "nowcast_m2",
       "target_quarter": "2023Q4",
-      "error": -0.02303702098543159
+      "error": -0.023037020985432477
     },
     {
       "model": "ar1",
@@ -1608,7 +1608,7 @@
       "model": "dfm",
       "horizon": "nowcast_m3",
       "target_quarter": "2023Q4",
-      "error": 0.6286755151615306
+      "error": 0.6639921578169448
     },
     {
       "model": "bridges",
@@ -1620,13 +1620,13 @@
       "model": "midas",
       "horizon": "nowcast_m3",
       "target_quarter": "2023Q4",
-      "error": -0.33029453377293105
+      "error": -0.33029453377293194
     },
     {
       "model": "ar1",
       "horizon": "nowcast_m1",
       "target_quarter": "2024Q1",
-      "error": -0.7133227925658341
+      "error": -0.713322792565835
     },
     {
       "model": "carry_forward",
@@ -1638,25 +1638,25 @@
       "model": "dfm",
       "horizon": "nowcast_m1",
       "target_quarter": "2024Q1",
-      "error": -0.0647488841016628
+      "error": -0.0647488841021513
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m1",
       "target_quarter": "2024Q1",
-      "error": -0.12191601614166014
+      "error": -0.12191601614166103
     },
     {
       "model": "midas",
       "horizon": "nowcast_m1",
       "target_quarter": "2024Q1",
-      "error": -0.9274956958610527
+      "error": -0.9274956958610536
     },
     {
       "model": "ar1",
       "horizon": "forecast",
       "target_quarter": "2024Q2",
-      "error": -0.9723075704325721
+      "error": -0.972307570432573
     },
     {
       "model": "carry_forward",
@@ -1668,7 +1668,7 @@
       "model": "dfm",
       "horizon": "forecast",
       "target_quarter": "2024Q2",
-      "error": -0.5428141582090502
+      "error": -0.5261111696601501
     },
     {
       "model": "bridges",
@@ -1680,7 +1680,7 @@
       "model": "midas",
       "horizon": "forecast",
       "target_quarter": "2024Q2",
-      "error": -1.1977317646137475
+      "error": -1.1977317646137484
     },
     {
       "model": "ar1",
@@ -1698,7 +1698,7 @@
       "model": "dfm",
       "horizon": "nowcast_m2",
       "target_quarter": "2024Q1",
-      "error": -0.8329364128028658
+      "error": -0.8329364128018888
     },
     {
       "model": "bridges",
@@ -1728,13 +1728,13 @@
       "model": "dfm",
       "horizon": "nowcast_m3",
       "target_quarter": "2024Q1",
-      "error": -0.711264083087416
+      "error": -0.7269240898846849
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m3",
       "target_quarter": "2024Q1",
-      "error": 0.4923214417467463
+      "error": 0.4923214417467472
     },
     {
       "model": "midas",
@@ -1758,19 +1758,19 @@
       "model": "dfm",
       "horizon": "nowcast_m1",
       "target_quarter": "2024Q2",
-      "error": -1.011072833462447
+      "error": -1.0535841509817363
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m1",
       "target_quarter": "2024Q2",
-      "error": 0.2746126849791466
+      "error": 0.2746126849791475
     },
     {
       "model": "midas",
       "horizon": "nowcast_m1",
       "target_quarter": "2024Q2",
-      "error": -0.250891825144274
+      "error": -0.2508918251442749
     },
     {
       "model": "ar1",
@@ -1788,19 +1788,19 @@
       "model": "dfm",
       "horizon": "forecast",
       "target_quarter": "2024Q3",
-      "error": -0.8130008546834242
+      "error": -5.778928588688883
     },
     {
       "model": "bridges",
       "horizon": "forecast",
       "target_quarter": "2024Q3",
-      "error": 0.4435399718612443
+      "error": 0.44353997186124605
     },
     {
       "model": "midas",
       "horizon": "forecast",
       "target_quarter": "2024Q3",
-      "error": -0.06551405698116675
+      "error": -0.06551405698116763
     },
     {
       "model": "ar1",
@@ -1818,19 +1818,19 @@
       "model": "dfm",
       "horizon": "backcast",
       "target_quarter": "2024Q1",
-      "error": -0.7078178540103961
+      "error": -0.7268696191032884
     },
     {
       "model": "bridges",
       "horizon": "backcast",
       "target_quarter": "2024Q1",
-      "error": 0.5783513058557901
+      "error": 0.578351305855791
     },
     {
       "model": "midas",
       "horizon": "backcast",
       "target_quarter": "2024Q1",
-      "error": 0.019344243608420797
+      "error": 0.01934424360841991
     },
     {
       "model": "ar1",
@@ -1848,13 +1848,13 @@
       "model": "dfm",
       "horizon": "nowcast_m2",
       "target_quarter": "2024Q2",
-      "error": -0.2913429729147117
+      "error": -0.29134297292907796
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m2",
       "target_quarter": "2024Q2",
-      "error": -0.11946058623397526
+      "error": -0.11946058623397349
     },
     {
       "model": "midas",
@@ -1878,19 +1878,19 @@
       "model": "dfm",
       "horizon": "nowcast_m3",
       "target_quarter": "2024Q2",
-      "error": -0.31714151902084886
+      "error": -0.3171415190229361
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m3",
       "target_quarter": "2024Q2",
-      "error": -0.833160134129387
+      "error": -0.8331601341294173
     },
     {
       "model": "midas",
       "horizon": "nowcast_m3",
       "target_quarter": "2024Q2",
-      "error": -0.014279924091946228
+      "error": -0.01427992409194534
     },
     {
       "model": "ar1",
@@ -1908,19 +1908,19 @@
       "model": "dfm",
       "horizon": "nowcast_m1",
       "target_quarter": "2024Q3",
-      "error": 0.08164768975099346
+      "error": 0.08165551621094025
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m1",
       "target_quarter": "2024Q3",
-      "error": -1.1190403051594071
+      "error": -1.1190403051595643
     },
     {
       "model": "midas",
       "horizon": "nowcast_m1",
       "target_quarter": "2024Q3",
-      "error": -0.48718576925288115
+      "error": -0.48718576925288026
     },
     {
       "model": "ar1",
@@ -1938,19 +1938,19 @@
       "model": "dfm",
       "horizon": "forecast",
       "target_quarter": "2024Q4",
-      "error": 0.2823790637061707
+      "error": 0.2823790637030399
     },
     {
       "model": "bridges",
       "horizon": "forecast",
       "target_quarter": "2024Q4",
-      "error": -1.5907494825487767
+      "error": -1.5907494825489348
     },
     {
       "model": "midas",
       "horizon": "forecast",
       "target_quarter": "2024Q4",
-      "error": -0.879740537312208
+      "error": -0.8797405373122071
     },
     {
       "model": "ar1",
@@ -1968,19 +1968,19 @@
       "model": "dfm",
       "horizon": "backcast",
       "target_quarter": "2024Q2",
-      "error": -0.231134221682618
+      "error": -0.23113272876858115
     },
     {
       "model": "bridges",
       "horizon": "backcast",
       "target_quarter": "2024Q2",
-      "error": -1.1282702414779218
+      "error": -1.1282702414780799
     },
     {
       "model": "midas",
       "horizon": "backcast",
       "target_quarter": "2024Q2",
-      "error": -0.6725635374159884
+      "error": -0.6725635374159875
     },
     {
       "model": "ar1",
@@ -1998,19 +1998,19 @@
       "model": "dfm",
       "horizon": "nowcast_m2",
       "target_quarter": "2024Q3",
-      "error": 0.15456538886094684
+      "error": 0.16330894650545513
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m2",
       "target_quarter": "2024Q3",
-      "error": -0.6115873917584969
+      "error": -0.6115873917584933
     },
     {
       "model": "midas",
       "horizon": "nowcast_m2",
       "target_quarter": "2024Q3",
-      "error": 0.020148775088313364
+      "error": 0.0201487750883107
     },
     {
       "model": "ar1",
@@ -2028,19 +2028,19 @@
       "model": "dfm",
       "horizon": "nowcast_m3",
       "target_quarter": "2024Q3",
-      "error": 0.19906566612493926
+      "error": 0.20946257390724554
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m3",
       "target_quarter": "2024Q3",
-      "error": -2.508752462151582
+      "error": -2.508752462151567
     },
     {
       "model": "midas",
       "horizon": "nowcast_m3",
       "target_quarter": "2024Q3",
-      "error": -5.158345216738761
+      "error": -5.1583452167386765
     },
     {
       "model": "ar1",
@@ -2058,13 +2058,13 @@
       "model": "dfm",
       "horizon": "nowcast_m1",
       "target_quarter": "2024Q4",
-      "error": -0.33812453758633954
+      "error": -0.334858808162255
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m1",
       "target_quarter": "2024Q4",
-      "error": -2.950384241156765
+      "error": -2.950384241156733
     },
     {
       "model": "midas",
@@ -2088,13 +2088,13 @@
       "model": "dfm",
       "horizon": "forecast",
       "target_quarter": "2025Q1",
-      "error": -0.4567825399327292
+      "error": -0.4567825464552451
     },
     {
       "model": "bridges",
       "horizon": "forecast",
       "target_quarter": "2025Q1",
-      "error": -2.857078688086644
+      "error": -2.857078688086612
     },
     {
       "model": "midas",
@@ -2118,13 +2118,13 @@
       "model": "dfm",
       "horizon": "backcast",
       "target_quarter": "2024Q3",
-      "error": 0.1507275684567846
+      "error": 0.14976675662322325
     },
     {
       "model": "bridges",
       "horizon": "backcast",
       "target_quarter": "2024Q3",
-      "error": -2.6472699852019
+      "error": -2.6472699852018686
     },
     {
       "model": "midas",
@@ -2148,7 +2148,7 @@
       "model": "dfm",
       "horizon": "nowcast_m2",
       "target_quarter": "2024Q4",
-      "error": -0.10877121813136714
+      "error": -0.10877369018714944
     },
     {
       "model": "bridges",
@@ -2178,13 +2178,13 @@
       "model": "dfm",
       "horizon": "nowcast_m3",
       "target_quarter": "2024Q4",
-      "error": -0.07037922011598141
+      "error": -0.07037922011604802
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m3",
       "target_quarter": "2024Q4",
-      "error": -1.5137567862661854
+      "error": -1.5137567862663142
     },
     {
       "model": "midas",
@@ -2208,13 +2208,13 @@
       "model": "dfm",
       "horizon": "nowcast_m1",
       "target_quarter": "2025Q1",
-      "error": -0.1343897797601663
+      "error": -0.1343897797605882
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m1",
       "target_quarter": "2025Q1",
-      "error": -0.4442876843958352
+      "error": -0.44428768439580857
     },
     {
       "model": "midas",
@@ -2238,13 +2238,13 @@
       "model": "dfm",
       "horizon": "forecast",
       "target_quarter": "2025Q2",
-      "error": -1.0194407178869902
+      "error": -0.9615354929287578
     },
     {
       "model": "bridges",
       "horizon": "forecast",
       "target_quarter": "2025Q2",
-      "error": -1.2786937511100414
+      "error": -1.2786937511100138
     },
     {
       "model": "midas",
@@ -2268,13 +2268,13 @@
       "model": "dfm",
       "horizon": "nowcast_m2",
       "target_quarter": "2025Q1",
-      "error": -0.603736810130215
+      "error": -0.6078747210115116
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m2",
       "target_quarter": "2025Q1",
-      "error": -0.30473030849231453
+      "error": -0.30473030849231275
     },
     {
       "model": "midas",
@@ -2298,19 +2298,19 @@
       "model": "dfm",
       "horizon": "nowcast_m3",
       "target_quarter": "2025Q1",
-      "error": -0.5778143670244846
+      "error": -0.5715662068576739
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m3",
       "target_quarter": "2025Q1",
-      "error": -0.49013678328351595
+      "error": -0.4901367832835124
     },
     {
       "model": "midas",
       "horizon": "nowcast_m3",
       "target_quarter": "2025Q1",
-      "error": -0.08377188603980645
+      "error": -0.08377188603980734
     },
     {
       "model": "ar1",
@@ -2328,13 +2328,13 @@
       "model": "dfm",
       "horizon": "nowcast_m1",
       "target_quarter": "2025Q2",
-      "error": -1.4381025804598346
+      "error": -1.43810258045999
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m1",
       "target_quarter": "2025Q2",
-      "error": -1.43366547595215
+      "error": -1.433665475952143
     },
     {
       "model": "midas",
@@ -2358,13 +2358,13 @@
       "model": "dfm",
       "horizon": "forecast",
       "target_quarter": "2025Q3",
-      "error": -3.264537999301128
+      "error": -3.2630363655229386
     },
     {
       "model": "bridges",
       "horizon": "forecast",
       "target_quarter": "2025Q3",
-      "error": -3.214533011703513
+      "error": -3.214533011703505
     },
     {
       "model": "midas",
@@ -2388,13 +2388,13 @@
       "model": "dfm",
       "horizon": "backcast",
       "target_quarter": "2025Q1",
-      "error": -0.5956216571481239
+      "error": -0.5956216571483459
     },
     {
       "model": "bridges",
       "horizon": "backcast",
       "target_quarter": "2025Q1",
-      "error": -0.5159705184367018
+      "error": -0.515970518436693
     },
     {
       "model": "midas",
@@ -2418,13 +2418,13 @@
       "model": "dfm",
       "horizon": "nowcast_m2",
       "target_quarter": "2025Q2",
-      "error": -0.9231670757571164
+      "error": -0.8925641083649261
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m2",
       "target_quarter": "2025Q2",
-      "error": -1.5551028858056277
+      "error": -1.5551028858056162
     },
     {
       "model": "midas",
@@ -2448,13 +2448,13 @@
       "model": "dfm",
       "horizon": "nowcast_m3",
       "target_quarter": "2025Q2",
-      "error": -1.013680875521441
+      "error": -1.0136808755202642
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m3",
       "target_quarter": "2025Q2",
-      "error": -0.9767785348432163
+      "error": -0.9767785348432296
     },
     {
       "model": "midas",
@@ -2478,13 +2478,13 @@
       "model": "dfm",
       "horizon": "nowcast_m1",
       "target_quarter": "2025Q3",
-      "error": -2.718486764489577
+      "error": -2.725351222262181
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m1",
       "target_quarter": "2025Q3",
-      "error": -2.103232232207426
+      "error": -2.1032322322074375
     },
     {
       "model": "midas",
@@ -2508,13 +2508,13 @@
       "model": "dfm",
       "horizon": "forecast",
       "target_quarter": "2025Q4",
-      "error": -0.24216796274740116
+      "error": -0.23809193634981973
     },
     {
       "model": "bridges",
       "horizon": "forecast",
       "target_quarter": "2025Q4",
-      "error": 0.06747704890217765
+      "error": 0.06747704890216433
     },
     {
       "model": "midas",
@@ -2538,13 +2538,13 @@
       "model": "dfm",
       "horizon": "backcast",
       "target_quarter": "2025Q2",
-      "error": -0.8995734601501182
+      "error": -0.9045239494509882
     },
     {
       "model": "bridges",
       "horizon": "backcast",
       "target_quarter": "2025Q2",
-      "error": -0.23502513601547914
+      "error": -0.2350251360154907
     },
     {
       "model": "midas",
@@ -2568,19 +2568,19 @@
       "model": "dfm",
       "horizon": "nowcast_m2",
       "target_quarter": "2025Q3",
-      "error": -1.9472154317041266
+      "error": -1.947215431729595
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m2",
       "target_quarter": "2025Q3",
-      "error": -1.8404730235263145
+      "error": -1.8404730235263127
     },
     {
       "model": "midas",
       "horizon": "nowcast_m2",
       "target_quarter": "2025Q3",
-      "error": -2.1841457153995547
+      "error": -2.184145715399554
     },
     {
       "model": "ar1",
@@ -2598,13 +2598,13 @@
       "model": "dfm",
       "horizon": "nowcast_m3",
       "target_quarter": "2025Q3",
-      "error": -1.9891508500443154
+      "error": -1.9985334846763756
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m3",
       "target_quarter": "2025Q3",
-      "error": -2.8980019023584687
+      "error": -2.89800190235846
     },
     {
       "model": "midas",
@@ -2628,13 +2628,13 @@
       "model": "dfm",
       "horizon": "nowcast_m1",
       "target_quarter": "2025Q4",
-      "error": 0.418369448438745
+      "error": 0.418369448442542
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m1",
       "target_quarter": "2025Q4",
-      "error": -0.48859760430924837
+      "error": -0.4885976043092439
     },
     {
       "model": "midas",
@@ -2658,13 +2658,13 @@
       "model": "dfm",
       "horizon": "forecast",
       "target_quarter": "2026Q1",
-      "error": -1.7138718205211916
+      "error": -1.7249922365024943
     },
     {
       "model": "bridges",
       "horizon": "forecast",
       "target_quarter": "2026Q1",
-      "error": -2.2290458706845975
+      "error": -2.229045870684593
     },
     {
       "model": "midas",
@@ -2688,13 +2688,13 @@
       "model": "dfm",
       "horizon": "backcast",
       "target_quarter": "2025Q3",
-      "error": -1.9949825678666064
+      "error": -1.9949825678622766
     },
     {
       "model": "bridges",
       "horizon": "backcast",
       "target_quarter": "2025Q3",
-      "error": -2.586413106649217
+      "error": -2.5864131066492115
     },
     {
       "model": "midas",
@@ -2718,7 +2718,7 @@
       "model": "dfm",
       "horizon": "nowcast_m2",
       "target_quarter": "2025Q4",
-      "error": 0.8202233823202691
+      "error": 0.8202233823202913
     },
     {
       "model": "bridges",
@@ -2730,7 +2730,7 @@
       "model": "midas",
       "horizon": "nowcast_m2",
       "target_quarter": "2025Q4",
-      "error": 2.205629129987079
+      "error": 2.205629129987056
     },
     {
       "model": "ar1",
@@ -2748,19 +2748,19 @@
       "model": "dfm",
       "horizon": "nowcast_m3",
       "target_quarter": "2025Q4",
-      "error": 0.8137563831157673
+      "error": 0.8149520783069368
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m3",
       "target_quarter": "2025Q4",
-      "error": -0.11328243300302798
+      "error": -0.11328243300302887
     },
     {
       "model": "midas",
       "horizon": "nowcast_m3",
       "target_quarter": "2025Q4",
-      "error": 1.3283410096199155
+      "error": 1.3283410096198853
     },
     {
       "model": "ar1",
@@ -2778,19 +2778,19 @@
       "model": "dfm",
       "horizon": "nowcast_m1",
       "target_quarter": "2026Q1",
-      "error": -1.4473176692889904
+      "error": -1.479907900280904
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m1",
       "target_quarter": "2026Q1",
-      "error": -0.6672712790707624
+      "error": -0.6672712790707669
     },
     {
       "model": "midas",
       "horizon": "nowcast_m1",
       "target_quarter": "2026Q1",
-      "error": 2.816707887655907
+      "error": 2.8167078876559106
     },
     {
       "model": "ar1",
@@ -2808,19 +2808,19 @@
       "model": "dfm",
       "horizon": "forecast",
       "target_quarter": "2026Q2",
-      "error": -1.6751768403978131
+      "error": -1.6751768403984792
     },
     {
       "model": "bridges",
       "horizon": "forecast",
       "target_quarter": "2026Q2",
-      "error": -0.5011806322805867
+      "error": -0.5011806322805912
     },
     {
       "model": "midas",
       "horizon": "forecast",
       "target_quarter": "2026Q2",
-      "error": 3.0751804270280427
+      "error": 3.0751804270280463
     },
     {
       "model": "ar1",
@@ -2838,19 +2838,19 @@
       "model": "dfm",
       "horizon": "nowcast_m2",
       "target_quarter": "2026Q1",
-      "error": -1.7903845718499527
+      "error": -1.7903845718497973
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m2",
       "target_quarter": "2026Q1",
-      "error": -1.3717510668089874
+      "error": -1.3717510668089856
     },
     {
       "model": "midas",
       "horizon": "nowcast_m2",
       "target_quarter": "2026Q1",
-      "error": -1.256377377586464
+      "error": -1.2563773775864586
     },
     {
       "model": "ar1",
@@ -2868,19 +2868,19 @@
       "model": "dfm",
       "horizon": "nowcast_m3",
       "target_quarter": "2026Q1",
-      "error": -1.7641857380588837
+      "error": -1.7740530296043904
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m3",
       "target_quarter": "2026Q1",
-      "error": -1.2444218863151955
+      "error": -1.2444218863151937
     },
     {
       "model": "midas",
       "horizon": "nowcast_m3",
       "target_quarter": "2026Q1",
-      "error": -0.7190522332557823
+      "error": -0.7190522332557716
     },
     {
       "model": "ar1",
@@ -2898,19 +2898,19 @@
       "model": "dfm",
       "horizon": "nowcast_m1",
       "target_quarter": "2026Q2",
-      "error": -1.984578567628298
+      "error": -1.9818839107335453
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m1",
       "target_quarter": "2026Q2",
-      "error": -0.8094450180026378
+      "error": -0.8094450180026369
     },
     {
       "model": "midas",
       "horizon": "nowcast_m1",
       "target_quarter": "2026Q2",
-      "error": 1.1728515156429324
+      "error": 1.1728515156429378
     },
     {
       "model": "ar1",
@@ -2928,19 +2928,19 @@
       "model": "dfm",
       "horizon": "forecast",
       "target_quarter": "2026Q3",
-      "error": -2.097956755516166
+      "error": -2.08710692411334
     },
     {
       "model": "bridges",
       "horizon": "forecast",
       "target_quarter": "2026Q3",
-      "error": -0.5165034537302997
+      "error": -0.5165034537302979
     },
     {
       "model": "midas",
       "horizon": "forecast",
       "target_quarter": "2026Q3",
-      "error": 1.588026267238149
+      "error": 1.5880262672381544
     },
     {
       "model": "ar1",
@@ -2958,19 +2958,19 @@
       "model": "dfm",
       "horizon": "backcast",
       "target_quarter": "2026Q1",
-      "error": -1.75747543569625
+      "error": -1.7601033307061602
     },
     {
       "model": "bridges",
       "horizon": "backcast",
       "target_quarter": "2026Q1",
-      "error": -0.7769965198510267
+      "error": -0.776996519851024
     },
     {
       "model": "midas",
       "horizon": "backcast",
       "target_quarter": "2026Q1",
-      "error": 0.9143789762707968
+      "error": 0.9143789762708021
     },
     {
       "model": "ar1",
@@ -2988,13 +2988,13 @@
       "model": "dfm",
       "horizon": "nowcast_m2",
       "target_quarter": "2026Q2",
-      "error": -0.5239130750894274
+      "error": -0.523913075089494
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m2",
       "target_quarter": "2026Q2",
-      "error": -0.43316743474018704
+      "error": -0.4331674347401888
     },
     {
       "model": "midas",
@@ -3024,13 +3024,13 @@
       "model": "bridges",
       "horizon": "nowcast_m3",
       "target_quarter": "2026Q2",
-      "error": 0.36100423183631136
+      "error": 0.36100423183631314
     },
     {
       "model": "midas",
       "horizon": "nowcast_m3",
       "target_quarter": "2026Q2",
-      "error": 1.367393570205424
+      "error": 1.3673935702054223
     },
     {
       "model": "ar1",
@@ -3048,19 +3048,19 @@
       "model": "dfm",
       "horizon": "nowcast_m1",
       "target_quarter": "2026Q3",
-      "error": -0.7739399395982494
+      "error": -0.7739399395982272
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m1",
       "target_quarter": "2026Q3",
-      "error": 0.04765339490213627
+      "error": 0.047653394902138047
     },
     {
       "model": "midas",
       "horizon": "nowcast_m1",
       "target_quarter": "2026Q3",
-      "error": 1.3346958426189701
+      "error": 1.334695842618972
     },
     {
       "model": "ar1",
@@ -3078,19 +3078,19 @@
       "model": "dfm",
       "horizon": "backcast",
       "target_quarter": "2026Q2",
-      "error": -0.5043095829159574
+      "error": -0.5043095829158908
     },
     {
       "model": "bridges",
       "horizon": "backcast",
       "target_quarter": "2026Q2",
-      "error": -0.13266249581433698
+      "error": -0.13266249581433343
     },
     {
       "model": "midas",
       "horizon": "backcast",
       "target_quarter": "2026Q2",
-      "error": 0.9195210910237535
+      "error": 0.9195210910237552
     },
     {
       "model": "ar1",
@@ -3108,13 +3108,13 @@
       "model": "dfm",
       "horizon": "nowcast_m2",
       "target_quarter": "2026Q3",
-      "error": -0.38442836800725466
+      "error": -0.38442836800721025
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m2",
       "target_quarter": "2026Q3",
-      "error": -0.2539605595929677
+      "error": -0.2539605595929695
     },
     {
       "model": "midas",
@@ -3138,19 +3138,19 @@
       "model": "dfm",
       "horizon": "nowcast_m3",
       "target_quarter": "2026Q3",
-      "error": -0.2500258295502311
+      "error": -0.3388570552179271
     },
     {
       "model": "bridges",
       "horizon": "nowcast_m3",
       "target_quarter": "2026Q3",
-      "error": -2.1377974291654995
+      "error": -2.137797429165496
     },
     {
       "model": "midas",
       "horizon": "nowcast_m3",
       "target_quarter": "2026Q3",
-      "error": 0.10647869896297557
+      "error": 0.10647869896297735
     }
   ],
   "history": [
@@ -3159,10 +3159,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2022Q1",
       "run_date": "2022-01-01",
-      "forecast": 6.850142892929529,
+      "forecast": 6.850142892929533,
       "actual": 5.074395306365872,
       "actual_cum": 5.074395306365886,
-      "forecast_ytd": 6.850142892929529,
+      "forecast_ytd": 6.850142892929533,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -3183,10 +3183,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2022Q1",
       "run_date": "2022-01-01",
-      "forecast": 5.362693640858507,
+      "forecast": 5.362693640858418,
       "actual": 5.074395306365872,
       "actual_cum": 5.074395306365886,
-      "forecast_ytd": 5.362693640858507,
+      "forecast_ytd": 5.362693640858418,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -3195,10 +3195,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2022Q1",
       "run_date": "2022-01-01",
-      "forecast": 9.508526196682581,
+      "forecast": 9.508526196682583,
       "actual": 5.074395306365872,
       "actual_cum": 5.074395306365886,
-      "forecast_ytd": 9.508526196682581,
+      "forecast_ytd": 9.508526196682583,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -3219,7 +3219,7 @@
       "horizon": "forecast",
       "target_quarter": "2022Q2",
       "run_date": "2022-01-01",
-      "forecast": 6.361422564566246,
+      "forecast": 6.36142256456625,
       "actual": 4.156382489664438,
       "actual_cum": 4.546248683110505,
       "forecast_ytd": 6.568974714832865,
@@ -3243,10 +3243,10 @@
       "horizon": "forecast",
       "target_quarter": "2022Q2",
       "run_date": "2022-01-01",
-      "forecast": 5.621070772451975,
+      "forecast": 5.673833630526759,
       "actual": 4.156382489664438,
       "actual_cum": 4.546248683110505,
-      "forecast_ytd": 5.5113419027289945,
+      "forecast_ytd": 5.541697170998128,
       "target_share": 0.575315086725126,
       "unknown_share": 1.0
     },
@@ -3303,10 +3303,10 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2022Q1",
       "run_date": "2022-02-01",
-      "forecast": 5.246544638865269,
+      "forecast": 5.263518131986977,
       "actual": 5.074395306365872,
       "actual_cum": 5.074395306365886,
-      "forecast_ytd": 5.246544638865269,
+      "forecast_ytd": 5.263518131986977,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -3315,10 +3315,10 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2022Q1",
       "run_date": "2022-02-01",
-      "forecast": 7.821821478426497,
+      "forecast": 7.821821478426496,
       "actual": 5.074395306365872,
       "actual_cum": 5.074395306365886,
-      "forecast_ytd": 7.821821478426497,
+      "forecast_ytd": 7.821821478426496,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -3327,10 +3327,10 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2022Q1",
       "run_date": "2022-02-01",
-      "forecast": 7.103390462198495,
+      "forecast": 7.103390462198499,
       "actual": 5.074395306365872,
       "actual_cum": 5.074395306365886,
-      "forecast_ytd": 7.103390462198495,
+      "forecast_ytd": 7.103390462198499,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -3363,10 +3363,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2022Q1",
       "run_date": "2022-03-01",
-      "forecast": 5.236878378143595,
+      "forecast": 5.236878378126608,
       "actual": 5.074395306365872,
       "actual_cum": 5.074395306365886,
-      "forecast_ytd": 5.236878378143595,
+      "forecast_ytd": 5.236878378126608,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -3375,10 +3375,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2022Q1",
       "run_date": "2022-03-01",
-      "forecast": 7.2073906633848805,
+      "forecast": 7.207390663384879,
       "actual": 5.074395306365872,
       "actual_cum": 5.074395306365886,
-      "forecast_ytd": 7.2073906633848805,
+      "forecast_ytd": 7.207390663384879,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -3387,10 +3387,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2022Q1",
       "run_date": "2022-03-01",
-      "forecast": 9.240661308358819,
+      "forecast": 9.2406613083588,
       "actual": 5.074395306365872,
       "actual_cum": 5.074395306365886,
-      "forecast_ytd": 9.240661308358819,
+      "forecast_ytd": 9.2406613083588,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -3423,10 +3423,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2022Q2",
       "run_date": "2022-04-01",
-      "forecast": 5.6025369397468605,
+      "forecast": 5.621494137363392,
       "actual": 4.156382489664438,
       "actual_cum": 4.546248683110505,
-      "forecast_ytd": 5.42066834098458,
+      "forecast_ytd": 5.436512048464959,
       "target_share": 0.575315086725126,
       "unknown_share": 1.0
     },
@@ -3435,7 +3435,7 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2022Q2",
       "run_date": "2022-04-01",
-      "forecast": 6.610245590578847,
+      "forecast": 6.610245590578844,
       "actual": 4.156382489664438,
       "actual_cum": 4.546248683110505,
       "forecast_ytd": 6.654477741339893,
@@ -3447,10 +3447,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2022Q2",
       "run_date": "2022-04-01",
-      "forecast": 9.217047781173122,
+      "forecast": 9.217047781173093,
       "actual": 4.156382489664438,
       "actual_cum": 4.546248683110505,
-      "forecast_ytd": 9.217047781173115,
+      "forecast_ytd": 9.217047781173093,
       "target_share": 0.575315086725126,
       "unknown_share": 1.0
     },
@@ -3483,10 +3483,10 @@
       "horizon": "forecast",
       "target_quarter": "2022Q3",
       "run_date": "2022-04-01",
-      "forecast": 5.999627323025303,
+      "forecast": 5.999627323024526,
       "actual": 6.528555407244312,
       "actual_cum": 5.302775973753526,
-      "forecast_ytd": 5.641622174588745,
+      "forecast_ytd": 5.65141929152464,
       "target_share": 0.38163987511750175,
       "unknown_share": 1.0
     },
@@ -3495,7 +3495,7 @@
       "horizon": "forecast",
       "target_quarter": "2022Q3",
       "run_date": "2022-04-01",
-      "forecast": 6.490018706020894,
+      "forecast": 6.490018706020893,
       "actual": 6.528555407244312,
       "actual_cum": 5.302775973753526,
       "forecast_ytd": 6.591713615638817,
@@ -3507,10 +3507,10 @@
       "horizon": "forecast",
       "target_quarter": "2022Q3",
       "run_date": "2022-04-01",
-      "forecast": 9.217047781173122,
+      "forecast": 9.217047781173093,
       "actual": 6.528555407244312,
       "actual_cum": 5.302775973753526,
-      "forecast_ytd": 9.217047781173115,
+      "forecast_ytd": 9.217047781173093,
       "target_share": 0.38163987511750175,
       "unknown_share": 1.0
     },
@@ -3543,10 +3543,10 @@
       "horizon": "backcast",
       "target_quarter": "2022Q1",
       "run_date": "2022-04-01",
-      "forecast": 5.174293333540447,
+      "forecast": 5.185919236734149,
       "actual": 5.074395306365872,
       "actual_cum": 5.074395306365886,
-      "forecast_ytd": 5.174293333540447,
+      "forecast_ytd": 5.185919236734149,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -3555,10 +3555,10 @@
       "horizon": "backcast",
       "target_quarter": "2022Q1",
       "run_date": "2022-04-01",
-      "forecast": 6.714398456335144,
+      "forecast": 6.714398456335143,
       "actual": 5.074395306365872,
       "actual_cum": 5.074395306365886,
-      "forecast_ytd": 6.714398456335144,
+      "forecast_ytd": 6.714398456335143,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -3567,10 +3567,10 @@
       "horizon": "backcast",
       "target_quarter": "2022Q1",
       "run_date": "2022-04-01",
-      "forecast": 9.217047781173122,
+      "forecast": 9.217047781173093,
       "actual": 5.074395306365872,
       "actual_cum": 5.074395306365886,
-      "forecast_ytd": 9.217047781173122,
+      "forecast_ytd": 9.217047781173093,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -3603,10 +3603,10 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2022Q2",
       "run_date": "2022-05-01",
-      "forecast": 5.35668101053528,
+      "forecast": 5.356681010531528,
       "actual": 4.156382489664438,
       "actual_cum": 4.546248683110505,
-      "forecast_ytd": 5.236798530741349,
+      "forecast_ytd": 5.236798530739217,
       "target_share": 0.575315086725126,
       "unknown_share": 0.575315086725126
     },
@@ -3615,7 +3615,7 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2022Q2",
       "run_date": "2022-05-01",
-      "forecast": 5.4927672685115745,
+      "forecast": 5.492767268511574,
       "actual": 4.156382489664438,
       "actual_cum": 4.546248683110505,
       "forecast_ytd": 5.315091008051098,
@@ -3627,7 +3627,7 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2022Q2",
       "run_date": "2022-05-01",
-      "forecast": 5.751674962577498,
+      "forecast": 5.7516749625774946,
       "actual": 4.156382489664438,
       "actual_cum": 4.546248683110505,
       "forecast_ytd": 5.46404451051643,
@@ -3663,10 +3663,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2022Q2",
       "run_date": "2022-06-01",
-      "forecast": 5.341351744807943,
+      "forecast": 5.329966377243012,
       "actual": 4.156382489664438,
       "actual_cum": 4.546248683110505,
-      "forecast_ytd": 5.227979372900005,
+      "forecast_ytd": 5.22142919917199,
       "target_share": 0.575315086725126,
       "unknown_share": 0.575315086725126
     },
@@ -3687,7 +3687,7 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2022Q2",
       "run_date": "2022-06-01",
-      "forecast": 6.10353442515736,
+      "forecast": 6.103534425157356,
       "actual": 4.156382489664438,
       "actual_cum": 4.546248683110505,
       "forecast_ytd": 5.666474567745627,
@@ -3723,10 +3723,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2022Q3",
       "run_date": "2022-07-01",
-      "forecast": 5.649624349850102,
+      "forecast": 5.6496243498755705,
       "actual": 6.528555407244312,
       "actual_cum": 5.302775973753526,
-      "forecast_ytd": 5.39131523713221,
+      "forecast_ytd": 5.391315237150063,
       "target_share": 0.38163987511750175,
       "unknown_share": 0.737391783991636
     },
@@ -3735,7 +3735,7 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2022Q3",
       "run_date": "2022-07-01",
-      "forecast": 5.339269076020127,
+      "forecast": 5.339269076020126,
       "actual": 6.528555407244312,
       "actual_cum": 5.302775973753526,
       "forecast_ytd": 5.225692614111832,
@@ -3747,7 +3747,7 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2022Q3",
       "run_date": "2022-07-01",
-      "forecast": 5.75592385119466,
+      "forecast": 5.755923851194655,
       "actual": 6.528555407244312,
       "actual_cum": 5.302775973753526,
       "forecast_ytd": 5.576948855878405,
@@ -3783,10 +3783,10 @@
       "horizon": "forecast",
       "target_quarter": "2022Q4",
       "run_date": "2022-07-01",
-      "forecast": 5.9431991389560235,
+      "forecast": 5.943199138961863,
       "actual": 7.720838068092178,
       "actual_cum": 6.08592335737373,
-      "forecast_ytd": 5.570056070457929,
+      "forecast_ytd": 5.570056070471874,
       "target_share": 0.3238739755499852,
       "unknown_share": 0.8224437509223542
     },
@@ -3795,7 +3795,7 @@
       "horizon": "forecast",
       "target_quarter": "2022Q4",
       "run_date": "2022-07-01",
-      "forecast": 5.392138782539975,
+      "forecast": 5.392138782539974,
       "actual": 7.720838068092178,
       "actual_cum": 6.08592335737373,
       "forecast_ytd": 5.279600196395706,
@@ -3807,7 +3807,7 @@
       "horizon": "forecast",
       "target_quarter": "2022Q4",
       "run_date": "2022-07-01",
-      "forecast": 5.75592385119466,
+      "forecast": 5.755923851194655,
       "actual": 7.720838068092178,
       "actual_cum": 6.08592335737373,
       "forecast_ytd": 5.63491419913551,
@@ -3843,10 +3843,10 @@
       "horizon": "backcast",
       "target_quarter": "2022Q2",
       "run_date": "2022-07-01",
-      "forecast": 5.348152348893809,
+      "forecast": 5.348152348916679,
       "actual": 4.156382489664438,
       "actual_cum": 4.546248683110505,
-      "forecast_ytd": 5.231891863029459,
+      "forecast_ytd": 5.231891863042626,
       "target_share": 0.575315086725126,
       "unknown_share": 0.575315086725126
     },
@@ -3855,7 +3855,7 @@
       "horizon": "backcast",
       "target_quarter": "2022Q2",
       "run_date": "2022-07-01",
-      "forecast": 5.215535562034784,
+      "forecast": 5.215535562034783,
       "actual": 4.156382489664438,
       "actual_cum": 4.546248683110505,
       "forecast_ytd": 5.155595424796444,
@@ -3867,7 +3867,7 @@
       "horizon": "backcast",
       "target_quarter": "2022Q2",
       "run_date": "2022-07-01",
-      "forecast": 5.75592385119466,
+      "forecast": 5.755923851194655,
       "actual": 4.156382489664438,
       "actual_cum": 4.546248683110505,
       "forecast_ytd": 5.46648896023969,
@@ -3903,10 +3903,10 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2022Q3",
       "run_date": "2022-08-01",
-      "forecast": 4.986217032560458,
+      "forecast": 4.9936770609434245,
       "actual": 6.528555407244312,
       "actual_cum": 5.302775973753526,
-      "forecast_ytd": 4.7141581490502515,
+      "forecast_ytd": 4.7170051933506985,
       "target_share": 0.38163987511750175,
       "unknown_share": 0.38163987511750175
     },
@@ -3915,7 +3915,7 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2022Q3",
       "run_date": "2022-08-01",
-      "forecast": 4.4728466457626315,
+      "forecast": 4.47284664576263,
       "actual": 6.528555407244312,
       "actual_cum": 5.302775973753526,
       "forecast_ytd": 4.518235538743687,
@@ -3927,7 +3927,7 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2022Q3",
       "run_date": "2022-08-01",
-      "forecast": 4.27354620989899,
+      "forecast": 4.273546209898991,
       "actual": 6.528555407244312,
       "actual_cum": 5.302775973753526,
       "forecast_ytd": 4.442174545289834,
@@ -3963,10 +3963,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2022Q3",
       "run_date": "2022-09-01",
-      "forecast": 4.970473772487538,
+      "forecast": 4.977907872147713,
       "actual": 6.528555407244312,
       "actual_cum": 5.302775973753526,
-      "forecast_ytd": 4.708149893242064,
+      "forecast_ytd": 4.710987042107995,
       "target_share": 0.38163987511750175,
       "unknown_share": 0.38163987511750175
     },
@@ -3975,7 +3975,7 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2022Q3",
       "run_date": "2022-09-01",
-      "forecast": 6.592348554836664,
+      "forecast": 6.592348554836662,
       "actual": 6.528555407244312,
       "actual_cum": 5.302775973753526,
       "forecast_ytd": 5.327121982634009,
@@ -3987,7 +3987,7 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2022Q3",
       "run_date": "2022-09-01",
-      "forecast": 4.711570741755919,
+      "forecast": 4.71157074175592,
       "actual": 6.528555407244312,
       "actual_cum": 5.302775973753526,
       "forecast_ytd": 4.609342172926101,
@@ -4023,10 +4023,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2022Q4",
       "run_date": "2022-10-01",
-      "forecast": 5.011397855678568,
+      "forecast": 5.011397855678701,
       "actual": 7.720838068092178,
       "actual_cum": 6.08592335737373,
-      "forecast_ytd": 4.81179980177362,
+      "forecast_ytd": 4.8117998017737085,
       "target_share": 0.3238739755499852,
       "unknown_share": 0.5819106270847818
     },
@@ -4035,7 +4035,7 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2022Q4",
       "run_date": "2022-10-01",
-      "forecast": 5.937528971161521,
+      "forecast": 5.9375289711615205,
       "actual": 7.720838068092178,
       "actual_cum": 6.08592335737373,
       "forecast_ytd": 5.319804226334668,
@@ -4083,10 +4083,10 @@
       "horizon": "forecast",
       "target_quarter": "2023Q1",
       "run_date": "2022-10-01",
-      "forecast": 5.428431087313079,
+      "forecast": 5.406620087920433,
       "actual": 6.440385168544907,
       "actual_cum": 6.440385168544907,
-      "forecast_ytd": 5.428431087313079,
+      "forecast_ytd": 5.406620087920433,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -4095,10 +4095,10 @@
       "horizon": "forecast",
       "target_quarter": "2023Q1",
       "run_date": "2022-10-01",
-      "forecast": 5.983238317305296,
+      "forecast": 5.983238317305295,
       "actual": 6.440385168544907,
       "actual_cum": 6.440385168544907,
-      "forecast_ytd": 5.983238317305296,
+      "forecast_ytd": 5.983238317305295,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -4143,10 +4143,10 @@
       "horizon": "backcast",
       "target_quarter": "2022Q3",
       "run_date": "2022-10-01",
-      "forecast": 4.991539715358373,
+      "forecast": 4.991539715358484,
       "actual": 6.528555407244312,
       "actual_cum": 5.302775973753526,
-      "forecast_ytd": 4.716189497048506,
+      "forecast_ytd": 4.716189497048573,
       "target_share": 0.38163987511750175,
       "unknown_share": 0.38163987511750175
     },
@@ -4155,7 +4155,7 @@
       "horizon": "backcast",
       "target_quarter": "2022Q3",
       "run_date": "2022-10-01",
-      "forecast": 5.797838576669456,
+      "forecast": 5.797838576669454,
       "actual": 6.528555407244312,
       "actual_cum": 5.302775973753526,
       "forecast_ytd": 5.023905293786668,
@@ -4203,10 +4203,10 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2022Q4",
       "run_date": "2022-11-01",
-      "forecast": 5.348562497987164,
+      "forecast": 5.429092564668325,
       "actual": 7.720838068092178,
       "actual_cum": 6.08592335737373,
-      "forecast_ytd": 5.317605037383677,
+      "forecast_ytd": 5.343686630231015,
       "target_share": 0.3238739755499852,
       "unknown_share": 0.3238739755499852
     },
@@ -4215,7 +4215,7 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2022Q4",
       "run_date": "2022-11-01",
-      "forecast": 5.4546779034963055,
+      "forecast": 5.454677903496305,
       "actual": 7.720838068092178,
       "actual_cum": 6.08592335737373,
       "forecast_ytd": 5.351973055633041,
@@ -4263,10 +4263,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2022Q4",
       "run_date": "2022-12-01",
-      "forecast": 5.305490985126671,
+      "forecast": 5.321787884524909,
       "actual": 7.720838068092178,
       "actual_cum": 6.08592335737373,
-      "forecast_ytd": 5.303655295280607,
+      "forecast_ytd": 5.308933436877861,
       "target_share": 0.3238739755499852,
       "unknown_share": 0.3238739755499852
     },
@@ -4275,7 +4275,7 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2022Q4",
       "run_date": "2022-12-01",
-      "forecast": 4.937948253152482,
+      "forecast": 4.937948253152481,
       "actual": 7.720838068092178,
       "actual_cum": 6.08592335737373,
       "forecast_ytd": 5.184617769491617,
@@ -4287,7 +4287,7 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2022Q4",
       "run_date": "2022-12-01",
-      "forecast": 7.014630189187449,
+      "forecast": 7.0146301891874465,
       "actual": 7.720838068092178,
       "actual_cum": 6.08592335737373,
       "forecast_ytd": 5.857201004068102,
@@ -4323,10 +4323,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2023Q1",
       "run_date": "2023-01-01",
-      "forecast": 5.360821427975848,
+      "forecast": 5.296237483478672,
       "actual": 6.440385168544907,
       "actual_cum": 6.440385168544907,
-      "forecast_ytd": 5.360821427975848,
+      "forecast_ytd": 5.296237483478672,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -4335,10 +4335,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2023Q1",
       "run_date": "2023-01-01",
-      "forecast": 5.00820679165776,
+      "forecast": 5.008206791657759,
       "actual": 6.440385168544907,
       "actual_cum": 6.440385168544907,
-      "forecast_ytd": 5.00820679165776,
+      "forecast_ytd": 5.008206791657759,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -4347,10 +4347,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2023Q1",
       "run_date": "2023-01-01",
-      "forecast": 6.9801286878142275,
+      "forecast": 6.980128687814226,
       "actual": 6.440385168544907,
       "actual_cum": 6.440385168544907,
-      "forecast_ytd": 6.9801286878142275,
+      "forecast_ytd": 6.980128687814226,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -4383,10 +4383,10 @@
       "horizon": "forecast",
       "target_quarter": "2023Q2",
       "run_date": "2023-01-01",
-      "forecast": 5.53435104232225,
+      "forecast": 5.5317208011558705,
       "actual": 7.560268947749506,
       "actual_cum": 7.086699241405412,
-      "forecast_ytd": 5.460969884353872,
+      "forecast_ytd": 5.432141034333515,
       "target_share": 0.5771260240232582,
       "unknown_share": 1.0
     },
@@ -4395,7 +4395,7 @@
       "horizon": "forecast",
       "target_quarter": "2023Q2",
       "run_date": "2023-01-01",
-      "forecast": 5.092103249338131,
+      "forecast": 5.0921032493381295,
       "actual": 7.560268947749506,
       "actual_cum": 7.086699241405412,
       "forecast_ytd": 5.056625620708455,
@@ -4407,7 +4407,7 @@
       "horizon": "forecast",
       "target_quarter": "2023Q2",
       "run_date": "2023-01-01",
-      "forecast": 6.9801286878142275,
+      "forecast": 6.980128687814226,
       "actual": 7.560268947749506,
       "actual_cum": 7.086699241405412,
       "forecast_ytd": 6.9801286878142355,
@@ -4443,10 +4443,10 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2023Q1",
       "run_date": "2023-02-01",
-      "forecast": 6.267472119846129,
+      "forecast": 6.273468354175815,
       "actual": 6.440385168544907,
       "actual_cum": 6.440385168544907,
-      "forecast_ytd": 6.267472119846129,
+      "forecast_ytd": 6.273468354175815,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -4455,10 +4455,10 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2023Q1",
       "run_date": "2023-02-01",
-      "forecast": 6.410411058561431,
+      "forecast": 6.410411058561429,
       "actual": 6.440385168544907,
       "actual_cum": 6.440385168544907,
-      "forecast_ytd": 6.410411058561431,
+      "forecast_ytd": 6.410411058561429,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -4503,10 +4503,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2023Q1",
       "run_date": "2023-03-01",
-      "forecast": 6.147886417555415,
+      "forecast": 6.198950544332349,
       "actual": 6.440385168544907,
       "actual_cum": 6.440385168544907,
-      "forecast_ytd": 6.147886417555415,
+      "forecast_ytd": 6.198950544332349,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -4515,10 +4515,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2023Q1",
       "run_date": "2023-03-01",
-      "forecast": 1.9208695474141975,
+      "forecast": 1.9208695474141966,
       "actual": 6.440385168544907,
       "actual_cum": 6.440385168544907,
-      "forecast_ytd": 1.9208695474141975,
+      "forecast_ytd": 1.9208695474141966,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -4527,10 +4527,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2023Q1",
       "run_date": "2023-03-01",
-      "forecast": 8.156301439573234,
+      "forecast": 8.15630143957323,
       "actual": 6.440385168544907,
       "actual_cum": 6.440385168544907,
-      "forecast_ytd": 8.156301439573234,
+      "forecast_ytd": 8.15630143957323,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -4563,10 +4563,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2023Q2",
       "run_date": "2023-04-01",
-      "forecast": 6.403048398542932,
+      "forecast": 6.4030483985414,
       "actual": 7.560268947749506,
       "actual_cum": 7.086699241405412,
-      "forecast_ytd": 6.307300010499595,
+      "forecast_ytd": 6.307300010498529,
       "target_share": 0.5771260240232582,
       "unknown_share": 1.0
     },
@@ -4575,7 +4575,7 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2023Q2",
       "run_date": "2023-04-01",
-      "forecast": 2.8716858521131226,
+      "forecast": 2.8716858521131217,
       "actual": 7.560268947749506,
       "actual_cum": 7.086699241405412,
       "forecast_ytd": 2.9358222862923222,
@@ -4623,10 +4623,10 @@
       "horizon": "forecast",
       "target_quarter": "2023Q3",
       "run_date": "2023-04-01",
-      "forecast": 6.061645345922595,
+      "forecast": 16.846958494016764,
       "actual": 5.6547585055520955,
       "actual_cum": 6.547844721263175,
-      "forecast_ytd": 6.214857548959829,
+      "forecast_ytd": 10.273485532286063,
       "target_share": 0.37631062979789986,
       "unknown_share": 1.0
     },
@@ -4635,7 +4635,7 @@
       "horizon": "forecast",
       "target_quarter": "2023Q3",
       "run_date": "2023-04-01",
-      "forecast": 2.8159251406842687,
+      "forecast": 2.8159251406842682,
       "actual": 5.6547585055520955,
       "actual_cum": 6.547844721263175,
       "forecast_ytd": 2.8907037159175752,
@@ -4683,10 +4683,10 @@
       "horizon": "backcast",
       "target_quarter": "2023Q1",
       "run_date": "2023-04-01",
-      "forecast": 6.176625413249992,
+      "forecast": 6.176625413249592,
       "actual": 6.440385168544907,
       "actual_cum": 6.440385168544907,
-      "forecast_ytd": 6.176625413249992,
+      "forecast_ytd": 6.176625413249592,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -4695,10 +4695,10 @@
       "horizon": "backcast",
       "target_quarter": "2023Q1",
       "run_date": "2023-04-01",
-      "forecast": 3.0233538142548855,
+      "forecast": 3.023353814254885,
       "actual": 6.440385168544907,
       "actual_cum": 6.440385168544907,
-      "forecast_ytd": 3.0233538142548855,
+      "forecast_ytd": 3.023353814254885,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -4743,10 +4743,10 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2023Q2",
       "run_date": "2023-05-01",
-      "forecast": 6.839600215143493,
+      "forecast": 6.839600215147779,
       "actual": 7.560268947749506,
       "actual_cum": 7.086699241405412,
-      "forecast_ytd": 6.670782561118616,
+      "forecast_ytd": 6.67078256112108,
       "target_share": 0.5771260240232583,
       "unknown_share": 0.5771260240232583
     },
@@ -4767,7 +4767,7 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2023Q2",
       "run_date": "2023-05-01",
-      "forecast": 6.116304113411779,
+      "forecast": 6.116304113411778,
       "actual": 7.560268947749506,
       "actual_cum": 7.086699241405412,
       "forecast_ytd": 6.2533495577346665,
@@ -4803,10 +4803,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2023Q2",
       "run_date": "2023-06-01",
-      "forecast": 6.633627863357172,
+      "forecast": 6.633627863357128,
       "actual": 7.560268947749506,
       "actual_cum": 7.086699241405412,
-      "forecast_ytd": 6.551910556673457,
+      "forecast_ytd": 6.551910556673435,
       "target_share": 0.5771260240232583,
       "unknown_share": 0.5771260240232583
     },
@@ -4815,7 +4815,7 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2023Q2",
       "run_date": "2023-06-01",
-      "forecast": 5.780982458303943,
+      "forecast": 5.780982458303944,
       "actual": 7.560268947749506,
       "actual_cum": 7.086699241405412,
       "forecast_ytd": 6.05982670415337,
@@ -4863,10 +4863,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2023Q3",
       "run_date": "2023-07-01",
-      "forecast": 6.573136423674453,
+      "forecast": 6.555062075745344,
       "actual": 5.6547585055520955,
       "actual_cum": 6.547844721263175,
-      "forecast_ytd": 6.5699338824366516,
+      "forecast_ytd": 6.561749970270614,
       "target_share": 0.37631062979789986,
       "unknown_share": 0.736257996248208
     },
@@ -4875,7 +4875,7 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2023Q3",
       "run_date": "2023-07-01",
-      "forecast": 5.86589452488412,
+      "forecast": 5.865894524884122,
       "actual": 5.6547585055520955,
       "actual_cum": 6.547844721263175,
       "forecast_ytd": 6.072272433189174,
@@ -4923,10 +4923,10 @@
       "horizon": "forecast",
       "target_quarter": "2023Q4",
       "run_date": "2023-07-01",
-      "forecast": 6.780227191785282,
+      "forecast": 6.780227191787103,
       "actual": 5.824768607088288,
       "actual_cum": 6.316030042019264,
-      "forecast_ytd": 6.637352892825943,
+      "forecast_ytd": 6.631792703027362,
       "target_share": 0.32059512781510263,
       "unknown_share": 0.8208123976512249
     },
@@ -4935,7 +4935,7 @@
       "horizon": "forecast",
       "target_quarter": "2023Q4",
       "run_date": "2023-07-01",
-      "forecast": 5.802051403224246,
+      "forecast": 5.8020514032242465,
       "actual": 5.824768607088288,
       "actual_cum": 6.316030042019264,
       "forecast_ytd": 5.985640887549226,
@@ -4983,10 +4983,10 @@
       "horizon": "backcast",
       "target_quarter": "2023Q2",
       "run_date": "2023-07-01",
-      "forecast": 6.6615091796813575,
+      "forecast": 6.657668776771053,
       "actual": 7.560268947749506,
       "actual_cum": 7.086699241405412,
-      "forecast_ytd": 6.568001589908157,
+      "forecast_ytd": 6.565785193445883,
       "target_share": 0.5771260240232583,
       "unknown_share": 0.5771260240232583
     },
@@ -5043,10 +5043,10 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2023Q3",
       "run_date": "2023-08-01",
-      "forecast": 6.2714368364641615,
+      "forecast": 6.271436836461075,
       "actual": 5.6547585055520955,
       "actual_cum": 6.547844721263175,
-      "forecast_ytd": 6.779907332351409,
+      "forecast_ytd": 6.779907332350255,
       "target_share": 0.37631062979789986,
       "unknown_share": 0.37631062979789986
     },
@@ -5055,7 +5055,7 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2023Q3",
       "run_date": "2023-08-01",
-      "forecast": 6.238324329142601,
+      "forecast": 6.238324329142602,
       "actual": 5.6547585055520955,
       "actual_cum": 6.547844721263175,
       "forecast_ytd": 6.767446743867045,
@@ -5067,7 +5067,7 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2023Q3",
       "run_date": "2023-08-01",
-      "forecast": 6.362663996026947,
+      "forecast": 6.362663996026946,
       "actual": 5.6547585055520955,
       "actual_cum": 6.547844721263175,
       "forecast_ytd": 6.814237082221153,
@@ -5103,10 +5103,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2023Q3",
       "run_date": "2023-09-01",
-      "forecast": 6.291372689945618,
+      "forecast": 6.282316784907183,
       "actual": 5.6547585055520955,
       "actual_cum": 6.547844721263175,
-      "forecast_ytd": 6.787409405930589,
+      "forecast_ytd": 6.784001572602172,
       "target_share": 0.37631062979789986,
       "unknown_share": 0.37631062979789986
     },
@@ -5115,7 +5115,7 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2023Q3",
       "run_date": "2023-09-01",
-      "forecast": 6.2846090747535035,
+      "forecast": 6.284609074753504,
       "actual": 5.6547585055520955,
       "actual_cum": 6.547844721263175,
       "forecast_ytd": 6.784864185637929,
@@ -5163,10 +5163,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2023Q4",
       "run_date": "2023-10-01",
-      "forecast": 6.076588031956698,
+      "forecast": 6.103076221256121,
       "actual": 5.824768607088288,
       "actual_cum": 6.316030042019264,
-      "forecast_ytd": 6.533989487592495,
+      "forecast_ytd": 6.545109007969252,
       "target_share": 0.3205951278151027,
       "unknown_share": 0.5762624031547631
     },
@@ -5175,7 +5175,7 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2023Q4",
       "run_date": "2023-10-01",
-      "forecast": 6.230024635354826,
+      "forecast": 6.230024635354827,
       "actual": 5.824768607088288,
       "actual_cum": 6.316030042019264,
       "forecast_ytd": 6.683227453633744,
@@ -5187,7 +5187,7 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2023Q4",
       "run_date": "2023-10-01",
-      "forecast": 5.289718412669222,
+      "forecast": 5.289718412669224,
       "actual": 5.824768607088288,
       "actual_cum": 6.316030042019264,
       "forecast_ytd": 6.051166750614856,
@@ -5223,10 +5223,10 @@
       "horizon": "forecast",
       "target_quarter": "2024Q1",
       "run_date": "2023-10-01",
-      "forecast": 6.072565392028029,
+      "forecast": 5.90017692159972,
       "actual": 6.432442218772195,
       "actual_cum": 6.432442218772195,
-      "forecast_ytd": 6.072565392028029,
+      "forecast_ytd": 5.90017692159972,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -5235,10 +5235,10 @@
       "horizon": "forecast",
       "target_quarter": "2024Q1",
       "run_date": "2023-10-01",
-      "forecast": 6.061404412583715,
+      "forecast": 6.061404412583716,
       "actual": 6.432442218772195,
       "actual_cum": 6.432442218772195,
-      "forecast_ytd": 6.061404412583715,
+      "forecast_ytd": 6.061404412583716,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -5247,10 +5247,10 @@
       "horizon": "forecast",
       "target_quarter": "2024Q1",
       "run_date": "2023-10-01",
-      "forecast": 5.289718412669222,
+      "forecast": 5.289718412669224,
       "actual": 6.432442218772195,
       "actual_cum": 6.432442218772195,
-      "forecast_ytd": 5.289718412669222,
+      "forecast_ytd": 5.289718412669224,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -5283,10 +5283,10 @@
       "horizon": "backcast",
       "target_quarter": "2023Q3",
       "run_date": "2023-10-01",
-      "forecast": 6.191500506220526,
+      "forecast": 6.201777675792619,
       "actual": 5.6547585055520955,
       "actual_cum": 6.547844721263175,
-      "forecast_ytd": 6.749826441573692,
+      "forecast_ytd": 6.753693849727926,
       "target_share": 0.37631062979789986,
       "unknown_share": 0.37631062979789986
     },
@@ -5307,7 +5307,7 @@
       "horizon": "backcast",
       "target_quarter": "2023Q3",
       "run_date": "2023-10-01",
-      "forecast": 5.289718412669222,
+      "forecast": 5.289718412669224,
       "actual": 5.6547585055520955,
       "actual_cum": 6.547844721263175,
       "forecast_ytd": 6.4104762540089455,
@@ -5343,10 +5343,10 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2023Q4",
       "run_date": "2023-11-01",
-      "forecast": 6.482099507214123,
+      "forecast": 6.482099507214056,
       "actual": 5.824768607088288,
       "actual_cum": 6.316030042019264,
-      "forecast_ytd": 6.5267671259618965,
+      "forecast_ytd": 6.526767125961874,
       "target_share": 0.3205951278151027,
       "unknown_share": 0.3205951278151027
     },
@@ -5355,7 +5355,7 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2023Q4",
       "run_date": "2023-11-01",
-      "forecast": 6.099472588527438,
+      "forecast": 6.099472588527439,
       "actual": 5.824768607088288,
       "actual_cum": 6.316030042019264,
       "forecast_ytd": 6.404098800060054,
@@ -5367,7 +5367,7 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2023Q4",
       "run_date": "2023-11-01",
-      "forecast": 5.801731586102856,
+      "forecast": 5.801731586102855,
       "actual": 5.824768607088288,
       "actual_cum": 6.316030042019264,
       "forecast_ytd": 6.308644485331927,
@@ -5403,10 +5403,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2023Q4",
       "run_date": "2023-12-01",
-      "forecast": 6.4534441222498184,
+      "forecast": 6.488760764905233,
       "actual": 5.824768607088288,
       "actual_cum": 6.316030042019264,
-      "forecast_ytd": 6.51758034915666,
+      "forecast_ytd": 6.528902692722793,
       "target_share": 0.3205951278151027,
       "unknown_share": 0.3205951278151027
     },
@@ -5427,7 +5427,7 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2023Q4",
       "run_date": "2023-12-01",
-      "forecast": 5.494474073315357,
+      "forecast": 5.494474073315356,
       "actual": 5.824768607088288,
       "actual_cum": 6.316030042019264,
       "forecast_ytd": 6.2101392237476905,
@@ -5439,10 +5439,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2024Q1",
       "run_date": "2024-01-01",
-      "forecast": 5.719119426206361,
+      "forecast": 5.71911942620636,
       "actual": 6.432442218772195,
       "actual_cum": 6.432442218772195,
-      "forecast_ytd": 5.719119426206361,
+      "forecast_ytd": 5.71911942620636,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -5463,10 +5463,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2024Q1",
       "run_date": "2024-01-01",
-      "forecast": 6.367693334670532,
+      "forecast": 6.367693334670044,
       "actual": 6.432442218772195,
       "actual_cum": 6.432442218772195,
-      "forecast_ytd": 6.367693334670532,
+      "forecast_ytd": 6.367693334670044,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -5475,10 +5475,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2024Q1",
       "run_date": "2024-01-01",
-      "forecast": 6.310526202630535,
+      "forecast": 6.310526202630534,
       "actual": 6.432442218772195,
       "actual_cum": 6.432442218772195,
-      "forecast_ytd": 6.310526202630535,
+      "forecast_ytd": 6.310526202630534,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -5487,10 +5487,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2024Q1",
       "run_date": "2024-01-01",
-      "forecast": 5.504946522911142,
+      "forecast": 5.504946522911141,
       "actual": 6.432442218772195,
       "actual_cum": 6.432442218772195,
-      "forecast_ytd": 5.504946522911142,
+      "forecast_ytd": 5.504946522911141,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -5499,7 +5499,7 @@
       "horizon": "forecast",
       "target_quarter": "2024Q2",
       "run_date": "2024-01-01",
-      "forecast": 5.730370717092318,
+      "forecast": 5.730370717092317,
       "actual": 6.70267828752489,
       "actual_cum": 6.585464943253314,
       "forecast_ytd": 5.725490534227751,
@@ -5523,10 +5523,10 @@
       "horizon": "forecast",
       "target_quarter": "2024Q2",
       "run_date": "2024-01-01",
-      "forecast": 6.15986412931584,
+      "forecast": 6.17656711786474,
       "actual": 6.70267828752489,
       "actual_cum": 6.585464943253314,
-      "forecast_ytd": 6.250008854664202,
+      "forecast_ytd": 6.2594670177675615,
       "target_share": 0.5662557377606299,
       "unknown_share": 1.0
     },
@@ -5547,7 +5547,7 @@
       "horizon": "forecast",
       "target_quarter": "2024Q2",
       "run_date": "2024-01-01",
-      "forecast": 5.504946522911142,
+      "forecast": 5.504946522911141,
       "actual": 6.70267828752489,
       "actual_cum": 6.585464943253314,
       "forecast_ytd": 5.504946522911158,
@@ -5583,10 +5583,10 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2024Q1",
       "run_date": "2024-02-01",
-      "forecast": 5.599505805969329,
+      "forecast": 5.599505805970306,
       "actual": 6.432442218772195,
       "actual_cum": 6.432442218772195,
-      "forecast_ytd": 5.599505805969329,
+      "forecast_ytd": 5.599505805970306,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -5643,10 +5643,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2024Q1",
       "run_date": "2024-03-01",
-      "forecast": 5.721178135684779,
+      "forecast": 5.70551812888751,
       "actual": 6.432442218772195,
       "actual_cum": 6.432442218772195,
-      "forecast_ytd": 5.721178135684779,
+      "forecast_ytd": 5.70551812888751,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -5655,10 +5655,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2024Q1",
       "run_date": "2024-03-01",
-      "forecast": 6.924763660518941,
+      "forecast": 6.924763660518942,
       "actual": 6.432442218772195,
       "actual_cum": 6.432442218772195,
-      "forecast_ytd": 6.924763660518941,
+      "forecast_ytd": 6.924763660518942,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -5703,10 +5703,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2024Q2",
       "run_date": "2024-04-01",
-      "forecast": 5.691605454062443,
+      "forecast": 5.6490941365431535,
       "actual": 6.70267828752489,
       "actual_cum": 6.585464943253314,
-      "forecast_ytd": 5.705927217123685,
+      "forecast_ytd": 5.673591345864049,
       "target_share": 0.5662557377606299,
       "unknown_share": 1.0
     },
@@ -5715,7 +5715,7 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2024Q2",
       "run_date": "2024-04-01",
-      "forecast": 6.977290972504036,
+      "forecast": 6.977290972504037,
       "actual": 6.70267828752489,
       "actual_cum": 6.585464943253314,
       "forecast_ytd": 6.991822512258183,
@@ -5727,7 +5727,7 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2024Q2",
       "run_date": "2024-04-01",
-      "forecast": 6.451786462380616,
+      "forecast": 6.451786462380615,
       "actual": 6.70267828752489,
       "actual_cum": 6.585464943253314,
       "forecast_ytd": 6.4517864623806265,
@@ -5763,10 +5763,10 @@
       "horizon": "forecast",
       "target_quarter": "2024Q3",
       "run_date": "2024-04-01",
-      "forecast": 5.704299664678358,
+      "forecast": 0.7383719306728995,
       "actual": 6.517300519361783,
       "actual_cum": 6.559981264419406,
-      "forecast_ytd": 5.705318746877275,
+      "forecast_ytd": 3.8285299579541743,
       "target_share": 0.37385599964017474,
       "unknown_share": 1.0
     },
@@ -5775,7 +5775,7 @@
       "horizon": "forecast",
       "target_quarter": "2024Q3",
       "run_date": "2024-04-01",
-      "forecast": 6.960840491223027,
+      "forecast": 6.960840491223029,
       "actual": 6.517300519361783,
       "actual_cum": 6.559981264419406,
       "forecast_ytd": 6.980239697813206,
@@ -5787,7 +5787,7 @@
       "horizon": "forecast",
       "target_quarter": "2024Q3",
       "run_date": "2024-04-01",
-      "forecast": 6.451786462380616,
+      "forecast": 6.451786462380615,
       "actual": 6.517300519361783,
       "actual_cum": 6.559981264419406,
       "forecast_ytd": 6.4517864623806265,
@@ -5823,10 +5823,10 @@
       "horizon": "backcast",
       "target_quarter": "2024Q1",
       "run_date": "2024-04-01",
-      "forecast": 5.724624364761799,
+      "forecast": 5.705572599668907,
       "actual": 6.432442218772195,
       "actual_cum": 6.432442218772195,
-      "forecast_ytd": 5.724624364761799,
+      "forecast_ytd": 5.705572599668907,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -5835,10 +5835,10 @@
       "horizon": "backcast",
       "target_quarter": "2024Q1",
       "run_date": "2024-04-01",
-      "forecast": 7.010793524627985,
+      "forecast": 7.010793524627986,
       "actual": 6.432442218772195,
       "actual_cum": 6.432442218772195,
-      "forecast_ytd": 7.010793524627985,
+      "forecast_ytd": 7.010793524627986,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -5847,10 +5847,10 @@
       "horizon": "backcast",
       "target_quarter": "2024Q1",
       "run_date": "2024-04-01",
-      "forecast": 6.451786462380616,
+      "forecast": 6.451786462380615,
       "actual": 6.432442218772195,
       "actual_cum": 6.432442218772195,
-      "forecast_ytd": 6.451786462380616,
+      "forecast_ytd": 6.451786462380615,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -5883,10 +5883,10 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2024Q2",
       "run_date": "2024-05-01",
-      "forecast": 6.411335314610178,
+      "forecast": 6.411335314595812,
       "actual": 6.70267828752489,
       "actual_cum": 6.585464943253314,
-      "forecast_ytd": 6.420490313184102,
+      "forecast_ytd": 6.420490313175975,
       "target_share": 0.5662557377606299,
       "unknown_share": 0.5662557377606299
     },
@@ -5895,7 +5895,7 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2024Q2",
       "run_date": "2024-05-01",
-      "forecast": 6.5832177012909145,
+      "forecast": 6.583217701290916,
       "actual": 6.70267828752489,
       "actual_cum": 6.585464943253314,
       "forecast_ytd": 6.517819700862049,
@@ -5943,10 +5943,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2024Q2",
       "run_date": "2024-06-01",
-      "forecast": 6.385536768504041,
+      "forecast": 6.385536768501954,
       "actual": 6.70267828752489,
       "actual_cum": 6.585464943253314,
-      "forecast_ytd": 6.405881738425623,
+      "forecast_ytd": 6.405881738424424,
       "target_share": 0.5662557377606299,
       "unknown_share": 0.5662557377606299
     },
@@ -5955,10 +5955,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2024Q2",
       "run_date": "2024-06-01",
-      "forecast": 5.869518153395503,
+      "forecast": 5.869518153395473,
       "actual": 6.70267828752489,
       "actual_cum": 6.585464943253314,
-      "forecast_ytd": 6.113683236829104,
+      "forecast_ytd": 6.113683236829082,
       "target_share": 0.5662557377606299,
       "unknown_share": 0.5662557377606299
     },
@@ -5967,7 +5967,7 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2024Q2",
       "run_date": "2024-06-01",
-      "forecast": 6.688398363432944,
+      "forecast": 6.6883983634329445,
       "actual": 6.70267828752489,
       "actual_cum": 6.585464943253314,
       "forecast_ytd": 6.57737885430143,
@@ -6003,10 +6003,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2024Q3",
       "run_date": "2024-07-01",
-      "forecast": 6.598948209112776,
+      "forecast": 6.598956035572723,
       "actual": 6.517300519361783,
       "actual_cum": 6.559981264419406,
-      "forecast_ytd": 6.508555340574995,
+      "forecast_ytd": 6.508558795868069,
       "target_share": 0.37385599964017474,
       "unknown_share": 0.7284136325083197
     },
@@ -6015,10 +6015,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2024Q3",
       "run_date": "2024-07-01",
-      "forecast": 5.3982602142023755,
+      "forecast": 5.398260214202218,
       "actual": 6.517300519361783,
       "actual_cum": 6.559981264419406,
-      "forecast_ytd": 5.741584506442443,
+      "forecast_ytd": 5.741584506442332,
       "target_share": 0.37385599964017474,
       "unknown_share": 0.7284136325083197
     },
@@ -6027,7 +6027,7 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2024Q3",
       "run_date": "2024-07-01",
-      "forecast": 6.030114750108901,
+      "forecast": 6.030114750108902,
       "actual": 6.517300519361783,
       "actual_cum": 6.559981264419406,
       "forecast_ytd": 6.139381405865296,
@@ -6063,10 +6063,10 @@
       "horizon": "forecast",
       "target_quarter": "2024Q4",
       "run_date": "2024-07-01",
-      "forecast": 7.19223435112728,
+      "forecast": 7.192234351124149,
       "actual": 6.909855287421109,
       "actual_cum": 6.67618796188367,
-      "forecast_ytd": 6.735631587220325,
+      "forecast_ytd": 6.735633894875859,
       "target_share": 0.3321386837104828,
       "unknown_share": 0.8186179711207179
     },
@@ -6075,10 +6075,10 @@
       "horizon": "forecast",
       "target_quarter": "2024Q4",
       "run_date": "2024-07-01",
-      "forecast": 5.319105804872333,
+      "forecast": 5.319105804872175,
       "actual": 6.909855287421109,
       "actual_cum": 6.67618796188367,
-      "forecast_ytd": 5.601262986607236,
+      "forecast_ytd": 5.601262986607103,
       "target_share": 0.3321386837104828,
       "unknown_share": 0.8186179711207179
     },
@@ -6087,7 +6087,7 @@
       "horizon": "forecast",
       "target_quarter": "2024Q4",
       "run_date": "2024-07-01",
-      "forecast": 6.030114750108901,
+      "forecast": 6.030114750108902,
       "actual": 6.909855287421109,
       "actual_cum": 6.67618796188367,
       "forecast_ytd": 6.1030897226489245,
@@ -6123,10 +6123,10 @@
       "horizon": "backcast",
       "target_quarter": "2024Q2",
       "run_date": "2024-07-01",
-      "forecast": 6.471544065842272,
+      "forecast": 6.471545558756309,
       "actual": 6.70267828752489,
       "actual_cum": 6.585464943253314,
-      "forecast_ytd": 6.454583864032681,
+      "forecast_ytd": 6.454584709403832,
       "target_share": 0.5662557377606299,
       "unknown_share": 0.5662557377606299
     },
@@ -6135,10 +6135,10 @@
       "horizon": "backcast",
       "target_quarter": "2024Q2",
       "run_date": "2024-07-01",
-      "forecast": 5.574408046046968,
+      "forecast": 5.57440804604681,
       "actual": 6.70267828752489,
       "actual_cum": 6.585464943253314,
-      "forecast_ytd": 5.94657544527184,
+      "forecast_ytd": 5.946575445271751,
       "target_share": 0.5662557377606299,
       "unknown_share": 0.5662557377606299
     },
@@ -6147,7 +6147,7 @@
       "horizon": "backcast",
       "target_quarter": "2024Q2",
       "run_date": "2024-07-01",
-      "forecast": 6.030114750108901,
+      "forecast": 6.030114750108902,
       "actual": 6.70267828752489,
       "actual_cum": 6.585464943253314,
       "forecast_ytd": 6.204621981182923,
@@ -6183,10 +6183,10 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2024Q3",
       "run_date": "2024-08-01",
-      "forecast": 6.671865908222729,
+      "forecast": 6.680609465867238,
       "actual": 6.517300519361783,
       "actual_cum": 6.559981264419406,
-      "forecast_ytd": 6.6177664623818355,
+      "forecast_ytd": 6.621035293865418,
       "target_share": 0.37385599964017474,
       "unknown_share": 0.37385599964017474
     },
@@ -6195,7 +6195,7 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2024Q3",
       "run_date": "2024-08-01",
-      "forecast": 5.905713127603286,
+      "forecast": 5.905713127603289,
       "actual": 6.517300519361783,
       "actual_cum": 6.559981264419406,
       "forecast_ytd": 6.331335648706249,
@@ -6207,7 +6207,7 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2024Q3",
       "run_date": "2024-08-01",
-      "forecast": 6.537449294450096,
+      "forecast": 6.537449294450093,
       "actual": 6.517300519361783,
       "actual_cum": 6.559981264419406,
       "forecast_ytd": 6.567514004871611,
@@ -6243,10 +6243,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2024Q3",
       "run_date": "2024-09-01",
-      "forecast": 6.716366185486722,
+      "forecast": 6.726763093269028,
       "actual": 6.517300519361783,
       "actual_cum": 6.559981264419406,
-      "forecast_ytd": 6.634403158022617,
+      "forecast_ytd": 6.6382901043747555,
       "target_share": 0.37385599964017474,
       "unknown_share": 0.37385599964017474
     },
@@ -6255,10 +6255,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2024Q3",
       "run_date": "2024-09-01",
-      "forecast": 4.0085480572102,
+      "forecast": 4.0085480572102155,
       "actual": 6.517300519361783,
       "actual_cum": 6.559981264419406,
-      "forecast_ytd": 5.622069104832006,
+      "forecast_ytd": 5.622069104832028,
       "target_share": 0.37385599964017474,
       "unknown_share": 0.37385599964017474
     },
@@ -6267,10 +6267,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2024Q3",
       "run_date": "2024-09-01",
-      "forecast": 1.3589553026230217,
+      "forecast": 1.358955302623106,
       "actual": 6.517300519361783,
       "actual_cum": 6.559981264419406,
-      "forecast_ytd": 4.631502956926448,
+      "forecast_ytd": 4.631502956926492,
       "target_share": 0.37385599964017474,
       "unknown_share": 0.37385599964017474
     },
@@ -6303,10 +6303,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2024Q4",
       "run_date": "2024-10-01",
-      "forecast": 6.57173074983477,
+      "forecast": 6.574996479258854,
       "actual": 6.909855287421109,
       "actual_cum": 6.67618796188367,
-      "forecast_ytd": 6.601517979216398,
+      "forecast_ytd": 6.602362754985225,
       "target_share": 0.3321386837104827,
       "unknown_share": 0.581822643732903
     },
@@ -6315,10 +6315,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2024Q4",
       "run_date": "2024-10-01",
-      "forecast": 3.9594710462643445,
+      "forecast": 3.9594710462643765,
       "actual": 6.909855287421109,
       "actual_cum": 6.67618796188367,
-      "forecast_ytd": 5.0352703704320545,
+      "forecast_ytd": 5.035270370432077,
       "target_share": 0.3321386837104827,
       "unknown_share": 0.581822643732903
     },
@@ -6363,10 +6363,10 @@
       "horizon": "forecast",
       "target_quarter": "2025Q1",
       "run_date": "2024-10-01",
-      "forecast": 6.374505891322246,
+      "forecast": 6.3745058847997305,
       "actual": 6.8312884312549755,
       "actual_cum": 6.8312884312549755,
-      "forecast_ytd": 6.374505891322246,
+      "forecast_ytd": 6.3745058847997305,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -6375,10 +6375,10 @@
       "horizon": "forecast",
       "target_quarter": "2025Q1",
       "run_date": "2024-10-01",
-      "forecast": 3.9742097431683314,
+      "forecast": 3.9742097431683634,
       "actual": 6.8312884312549755,
       "actual_cum": 6.8312884312549755,
-      "forecast_ytd": 3.9742097431683314,
+      "forecast_ytd": 3.9742097431683634,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -6423,10 +6423,10 @@
       "horizon": "backcast",
       "target_quarter": "2024Q3",
       "run_date": "2024-10-01",
-      "forecast": 6.668028087818567,
+      "forecast": 6.667067275985006,
       "actual": 6.517300519361783,
       "actual_cum": 6.559981264419406,
-      "forecast_ytd": 6.6163316701981945,
+      "forecast_ytd": 6.615972464929687,
       "target_share": 0.37385599964017474,
       "unknown_share": 0.37385599964017474
     },
@@ -6435,7 +6435,7 @@
       "horizon": "backcast",
       "target_quarter": "2024Q3",
       "run_date": "2024-10-01",
-      "forecast": 3.8700305341598824,
+      "forecast": 3.870030534159914,
       "actual": 6.517300519361783,
       "actual_cum": 6.559981264419406,
       "forecast_ytd": 5.570283497784367,
@@ -6483,10 +6483,10 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2024Q4",
       "run_date": "2024-11-01",
-      "forecast": 6.801084069289742,
+      "forecast": 6.80108159723396,
       "actual": 6.909855287421109,
       "actual_cum": 6.67618796188367,
-      "forecast_ytd": 6.640060832667949,
+      "forecast_ytd": 6.6400600116026,
       "target_share": 0.3321386837104828,
       "unknown_share": 0.3321386837104828
     },
@@ -6543,10 +6543,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2024Q4",
       "run_date": "2024-12-01",
-      "forecast": 6.839476067305128,
+      "forecast": 6.839476067305061,
       "actual": 6.909855287421109,
       "actual_cum": 6.67618796188367,
-      "forecast_ytd": 6.652812300353794,
+      "forecast_ytd": 6.652812300353772,
       "target_share": 0.3321386837104828,
       "unknown_share": 0.3321386837104828
     },
@@ -6555,10 +6555,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2024Q4",
       "run_date": "2024-12-01",
-      "forecast": 5.396098501154924,
+      "forecast": 5.396098501154795,
       "actual": 6.909855287421109,
       "actual_cum": 6.67618796188367,
-      "forecast_ytd": 6.173410775435428,
+      "forecast_ytd": 6.173410775435362,
       "target_share": 0.3321386837104828,
       "unknown_share": 0.3321386837104828
     },
@@ -6603,10 +6603,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2025Q1",
       "run_date": "2025-01-01",
-      "forecast": 6.696898651494809,
+      "forecast": 6.696898651494387,
       "actual": 6.8312884312549755,
       "actual_cum": 6.8312884312549755,
-      "forecast_ytd": 6.696898651494809,
+      "forecast_ytd": 6.696898651494387,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -6615,10 +6615,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2025Q1",
       "run_date": "2025-01-01",
-      "forecast": 6.38700074685914,
+      "forecast": 6.387000746859167,
       "actual": 6.8312884312549755,
       "actual_cum": 6.8312884312549755,
-      "forecast_ytd": 6.38700074685914,
+      "forecast_ytd": 6.387000746859167,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -6663,10 +6663,10 @@
       "horizon": "forecast",
       "target_quarter": "2025Q2",
       "run_date": "2025-01-01",
-      "forecast": 6.5203062917160715,
+      "forecast": 6.578211516674304,
       "actual": 7.539747009603062,
       "actual_cum": 7.246956466130044,
-      "forecast_ytd": 6.593288078616544,
+      "forecast_ytd": 6.627262331738559,
       "target_share": 0.5867217189243059,
       "unknown_share": 1.0
     },
@@ -6675,10 +6675,10 @@
       "horizon": "forecast",
       "target_quarter": "2025Q2",
       "run_date": "2025-01-01",
-      "forecast": 6.26105325849302,
+      "forecast": 6.261053258493048,
       "actual": 7.539747009603062,
       "actual_cum": 7.246956466130044,
-      "forecast_ytd": 6.3131046199907725,
+      "forecast_ytd": 6.313104619990795,
       "target_share": 0.5867217189243059,
       "unknown_share": 1.0
     },
@@ -6723,10 +6723,10 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2025Q1",
       "run_date": "2025-02-01",
-      "forecast": 6.227551621124761,
+      "forecast": 6.223413710243464,
       "actual": 6.8312884312549755,
       "actual_cum": 6.8312884312549755,
-      "forecast_ytd": 6.227551621124761,
+      "forecast_ytd": 6.223413710243464,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -6735,10 +6735,10 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2025Q1",
       "run_date": "2025-02-01",
-      "forecast": 6.526558122762661,
+      "forecast": 6.526558122762663,
       "actual": 6.8312884312549755,
       "actual_cum": 6.8312884312549755,
-      "forecast_ytd": 6.526558122762661,
+      "forecast_ytd": 6.526558122762663,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -6783,10 +6783,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2025Q1",
       "run_date": "2025-03-01",
-      "forecast": 6.253474064230491,
+      "forecast": 6.259722224397302,
       "actual": 6.8312884312549755,
       "actual_cum": 6.8312884312549755,
-      "forecast_ytd": 6.253474064230491,
+      "forecast_ytd": 6.259722224397302,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -6795,10 +6795,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2025Q1",
       "run_date": "2025-03-01",
-      "forecast": 6.34115164797146,
+      "forecast": 6.341151647971463,
       "actual": 6.8312884312549755,
       "actual_cum": 6.8312884312549755,
-      "forecast_ytd": 6.34115164797146,
+      "forecast_ytd": 6.341151647971463,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -6807,10 +6807,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2025Q1",
       "run_date": "2025-03-01",
-      "forecast": 6.747516545215169,
+      "forecast": 6.747516545215168,
       "actual": 6.8312884312549755,
       "actual_cum": 6.8312884312549755,
-      "forecast_ytd": 6.747516545215169,
+      "forecast_ytd": 6.747516545215168,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -6843,10 +6843,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2025Q2",
       "run_date": "2025-04-01",
-      "forecast": 6.101644429143227,
+      "forecast": 6.101644429143072,
       "actual": 7.539747009603062,
       "actual_cum": 7.246956466130044,
-      "forecast_ytd": 6.157032953495523,
+      "forecast_ytd": 6.157032953495345,
       "target_share": 0.5867217189243059,
       "unknown_share": 1.0
     },
@@ -6855,7 +6855,7 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2025Q2",
       "run_date": "2025-04-01",
-      "forecast": 6.1060815336509116,
+      "forecast": 6.106081533650919,
       "actual": 7.539747009603062,
       "actual_cum": 7.246956466130044,
       "forecast_ytd": 6.192554384771687,
@@ -6903,10 +6903,10 @@
       "horizon": "forecast",
       "target_quarter": "2025Q3",
       "run_date": "2025-04-01",
-      "forecast": 5.974211598831003,
+      "forecast": 5.975713232609192,
       "actual": 9.23874959813213,
       "actual_cum": 8.002836857191724,
-      "forecast_ytd": 6.087652717748182,
+      "forecast_ytd": 6.088222583920055,
       "target_share": 0.37949743822135135,
       "unknown_share": 1.0
     },
@@ -6915,7 +6915,7 @@
       "horizon": "forecast",
       "target_quarter": "2025Q3",
       "run_date": "2025-04-01",
-      "forecast": 6.024216586428618,
+      "forecast": 6.024216586428626,
       "actual": 9.23874959813213,
       "actual_cum": 8.002836857191724,
       "forecast_ytd": 6.128670621544652,
@@ -6963,10 +6963,10 @@
       "horizon": "backcast",
       "target_quarter": "2025Q1",
       "run_date": "2025-04-01",
-      "forecast": 6.235666774106852,
+      "forecast": 6.23566677410663,
       "actual": 6.8312884312549755,
       "actual_cum": 6.8312884312549755,
-      "forecast_ytd": 6.235666774106852,
+      "forecast_ytd": 6.23566677410663,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -6975,10 +6975,10 @@
       "horizon": "backcast",
       "target_quarter": "2025Q1",
       "run_date": "2025-04-01",
-      "forecast": 6.315317912818274,
+      "forecast": 6.315317912818283,
       "actual": 6.8312884312549755,
       "actual_cum": 6.8312884312549755,
-      "forecast_ytd": 6.315317912818274,
+      "forecast_ytd": 6.315317912818283,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -7023,10 +7023,10 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2025Q2",
       "run_date": "2025-05-01",
-      "forecast": 6.616579933845945,
+      "forecast": 6.647182901238136,
       "actual": 7.539747009603062,
       "actual_cum": 7.246956466130044,
-      "forecast_ytd": 6.705314292587494,
+      "forecast_ytd": 6.723269718220015,
       "target_share": 0.5867217189243059,
       "unknown_share": 0.5867217189243059
     },
@@ -7035,7 +7035,7 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2025Q2",
       "run_date": "2025-05-01",
-      "forecast": 5.984644123797434,
+      "forecast": 5.9846441237974455,
       "actual": 7.539747009603062,
       "actual_cum": 7.246956466130044,
       "forecast_ytd": 6.334543827866024,
@@ -7083,10 +7083,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2025Q2",
       "run_date": "2025-06-01",
-      "forecast": 6.526066134081621,
+      "forecast": 6.5260661340827975,
       "actual": 7.539747009603062,
       "actual_cum": 7.246956466130044,
-      "forecast_ytd": 6.6522078804033935,
+      "forecast_ytd": 6.652207880404104,
       "target_share": 0.5867217189243059,
       "unknown_share": 0.5867217189243059
     },
@@ -7095,10 +7095,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2025Q2",
       "run_date": "2025-06-01",
-      "forecast": 6.562968474759845,
+      "forecast": 6.562968474759832,
       "actual": 7.539747009603062,
       "actual_cum": 7.246956466130044,
-      "forecast_ytd": 6.673859285158468,
+      "forecast_ytd": 6.6738592851584455,
       "target_share": 0.5867217189243059,
       "unknown_share": 0.5867217189243059
     },
@@ -7143,10 +7143,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2025Q3",
       "run_date": "2025-07-01",
-      "forecast": 6.520262833642554,
+      "forecast": 6.51339837586995,
       "actual": 9.23874959813213,
       "actual_cum": 8.002836857191724,
-      "forecast_ytd": 6.643677284641347,
+      "forecast_ytd": 6.639269953834126,
       "target_share": 0.37949743822135135,
       "unknown_share": 0.7435597678650554
     },
@@ -7155,10 +7155,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2025Q3",
       "run_date": "2025-07-01",
-      "forecast": 7.135517365924705,
+      "forecast": 7.135517365924693,
       "actual": 9.23874959813213,
       "actual_cum": 8.002836857191724,
-      "forecast_ytd": 7.119101814541806,
+      "forecast_ytd": 7.119101814541784,
       "target_share": 0.37949743822135135,
       "unknown_share": 0.7435597678650554
     },
@@ -7203,10 +7203,10 @@
       "horizon": "forecast",
       "target_quarter": "2025Q4",
       "run_date": "2025-07-01",
-      "forecast": 6.738706238160064,
+      "forecast": 6.742782264557645,
       "actual": 6.980874200907465,
       "actual_cum": 7.699624779328772,
-      "forecast_ytd": 6.6718719806768245,
+      "forecast_ytd": 6.669981626737109,
       "target_share": 0.2966958489123003,
       "unknown_share": 0.8196445202336001
     },
@@ -7215,10 +7215,10 @@
       "horizon": "forecast",
       "target_quarter": "2025Q4",
       "run_date": "2025-07-01",
-      "forecast": 7.048351249809643,
+      "forecast": 7.048351249809629,
       "actual": 6.980874200907465,
       "actual_cum": 7.699624779328772,
-      "forecast_ytd": 7.098110415677561,
+      "forecast_ytd": 7.098110415677539,
       "target_share": 0.2966958489123003,
       "unknown_share": 0.8196445202336001
     },
@@ -7263,10 +7263,10 @@
       "horizon": "backcast",
       "target_quarter": "2025Q2",
       "run_date": "2025-07-01",
-      "forecast": 6.6401735494529435,
+      "forecast": 6.635223060152073,
       "actual": 7.539747009603062,
       "actual_cum": 7.246956466130044,
-      "forecast_ytd": 6.719157179292057,
+      "forecast_ytd": 6.716252619699947,
       "target_share": 0.5867217189243059,
       "unknown_share": 0.5867217189243059
     },
@@ -7275,10 +7275,10 @@
       "horizon": "backcast",
       "target_quarter": "2025Q2",
       "run_date": "2025-07-01",
-      "forecast": 7.3047218735875825,
+      "forecast": 7.304721873587571,
       "actual": 7.539747009603062,
       "actual_cum": 7.246956466130044,
-      "forecast_ytd": 7.109062114336617,
+      "forecast_ytd": 7.109062114336595,
       "target_share": 0.5867217189243059,
       "unknown_share": 0.5867217189243059
     },
@@ -7323,10 +7323,10 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2025Q3",
       "run_date": "2025-08-01",
-      "forecast": 7.291534166428004,
+      "forecast": 7.291534166402536,
       "actual": 9.23874959813213,
       "actual_cum": 8.002836857191724,
-      "forecast_ytd": 7.2638735891949135,
+      "forecast_ytd": 7.263873589185255,
       "target_share": 0.37949743822135135,
       "unknown_share": 0.37949743822135135
     },
@@ -7335,7 +7335,7 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2025Q3",
       "run_date": "2025-08-01",
-      "forecast": 7.398276574605816,
+      "forecast": 7.398276574605818,
       "actual": 9.23874959813213,
       "actual_cum": 8.002836857191724,
       "forecast_ytd": 7.3043820596479625,
@@ -7347,7 +7347,7 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2025Q3",
       "run_date": "2025-08-01",
-      "forecast": 7.054603882732576,
+      "forecast": 7.054603882732577,
       "actual": 9.23874959813213,
       "actual_cum": 8.002836857191724,
       "forecast_ytd": 7.173959153495457,
@@ -7383,10 +7383,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2025Q3",
       "run_date": "2025-09-01",
-      "forecast": 7.2495987480878155,
+      "forecast": 7.240216113455755,
       "actual": 9.23874959813213,
       "actual_cum": 8.002836857191724,
-      "forecast_ytd": 7.247959205364074,
+      "forecast_ytd": 7.244398519557449,
       "target_share": 0.37949743822135135,
       "unknown_share": 0.37949743822135135
     },
@@ -7395,7 +7395,7 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2025Q3",
       "run_date": "2025-09-01",
-      "forecast": 6.340747695773662,
+      "forecast": 6.340747695773671,
       "actual": 9.23874959813213,
       "actual_cum": 8.002836857191724,
       "forecast_ytd": 6.903052559286071,
@@ -7443,10 +7443,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2025Q4",
       "run_date": "2025-10-01",
-      "forecast": 7.39924364934621,
+      "forecast": 7.399243649350007,
       "actual": 6.980874200907465,
       "actual_cum": 7.699624779328772,
-      "forecast_ytd": 7.291288174027422,
+      "forecast_ytd": 7.291288174029686,
       "target_share": 0.29669584891230033,
       "unknown_share": 0.5635979725405246
     },
@@ -7455,7 +7455,7 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2025Q4",
       "run_date": "2025-10-01",
-      "forecast": 6.4922765965982165,
+      "forecast": 6.492276596598221,
       "actual": 6.980874200907465,
       "actual_cum": 7.699624779328772,
       "forecast_ytd": 6.864340747597186,
@@ -7503,10 +7503,10 @@
       "horizon": "forecast",
       "target_quarter": "2026Q1",
       "run_date": "2025-10-01",
-      "forecast": 6.944720734691501,
+      "forecast": 6.933600318710198,
       "actual": 8.658592555212692,
       "actual_cum": 8.658592555212635,
-      "forecast_ytd": 6.944720734691501,
+      "forecast_ytd": 6.933600318710198,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -7515,10 +7515,10 @@
       "horizon": "forecast",
       "target_quarter": "2026Q1",
       "run_date": "2025-10-01",
-      "forecast": 6.429546684528095,
+      "forecast": 6.429546684528099,
       "actual": 8.658592555212692,
       "actual_cum": 8.658592555212635,
-      "forecast_ytd": 6.429546684528095,
+      "forecast_ytd": 6.429546684528099,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -7563,10 +7563,10 @@
       "horizon": "backcast",
       "target_quarter": "2025Q3",
       "run_date": "2025-10-01",
-      "forecast": 7.243767030265524,
+      "forecast": 7.243767030269854,
       "actual": 9.23874959813213,
       "actual_cum": 8.002836857191724,
-      "forecast_ytd": 7.245746083390081,
+      "forecast_ytd": 7.245746083391724,
       "target_share": 0.37949743822135135,
       "unknown_share": 0.37949743822135135
     },
@@ -7575,7 +7575,7 @@
       "horizon": "backcast",
       "target_quarter": "2025Q3",
       "run_date": "2025-10-01",
-      "forecast": 6.652336491482914,
+      "forecast": 6.652336491482919,
       "actual": 9.23874959813213,
       "actual_cum": 8.002836857191724,
       "forecast_ytd": 7.021299709036222,
@@ -7623,10 +7623,10 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2025Q4",
       "run_date": "2025-11-01",
-      "forecast": 7.801097583227734,
+      "forecast": 7.801097583227756,
       "actual": 6.980874200907465,
       "actual_cum": 7.699624779328772,
-      "forecast_ytd": 7.942981652044012,
+      "forecast_ytd": 7.942981652044034,
       "target_share": 0.29669584891230033,
       "unknown_share": 0.29669584891230033
     },
@@ -7647,7 +7647,7 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2025Q4",
       "run_date": "2025-11-01",
-      "forecast": 9.186503330894544,
+      "forecast": 9.18650333089452,
       "actual": 6.980874200907465,
       "actual_cum": 7.699624779328772,
       "forecast_ytd": 8.354025786436004,
@@ -7683,10 +7683,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2025Q4",
       "run_date": "2025-12-01",
-      "forecast": 7.794630584023232,
+      "forecast": 7.795826279214402,
       "actual": 6.980874200907465,
       "actual_cum": 7.699624779328772,
-      "forecast_ytd": 7.941062920225117,
+      "forecast_ytd": 7.94141767802492,
       "target_share": 0.29669584891230033,
       "unknown_share": 0.29669584891230033
     },
@@ -7695,7 +7695,7 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2025Q4",
       "run_date": "2025-12-01",
-      "forecast": 6.867591767904437,
+      "forecast": 6.867591767904436,
       "actual": 6.980874200907465,
       "actual_cum": 7.699624779328772,
       "forecast_ytd": 7.666014351702111,
@@ -7707,7 +7707,7 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2025Q4",
       "run_date": "2025-12-01",
-      "forecast": 8.30921521052738,
+      "forecast": 8.30921521052735,
       "actual": 6.980874200907465,
       "actual_cum": 7.699624779328772,
       "forecast_ytd": 8.093738042822984,
@@ -7743,10 +7743,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2026Q1",
       "run_date": "2026-01-01",
-      "forecast": 7.211274885923702,
+      "forecast": 7.178684654931788,
       "actual": 8.658592555212692,
       "actual_cum": 8.658592555212635,
-      "forecast_ytd": 7.211274885923702,
+      "forecast_ytd": 7.178684654931788,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -7755,10 +7755,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2026Q1",
       "run_date": "2026-01-01",
-      "forecast": 7.99132127614193,
+      "forecast": 7.9913212761419254,
       "actual": 8.658592555212692,
       "actual_cum": 8.658592555212635,
-      "forecast_ytd": 7.99132127614193,
+      "forecast_ytd": 7.9913212761419254,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -7767,10 +7767,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2026Q1",
       "run_date": "2026-01-01",
-      "forecast": 11.4753004428686,
+      "forecast": 11.475300442868603,
       "actual": 8.658592555212692,
       "actual_cum": 8.658592555212635,
-      "forecast_ytd": 11.4753004428686,
+      "forecast_ytd": 11.475300442868603,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -7803,10 +7803,10 @@
       "horizon": "forecast",
       "target_quarter": "2026Q2",
       "run_date": "2026-01-01",
-      "forecast": 6.724943175442744,
+      "forecast": 6.724943175442077,
       "actual": 8.400120015840557,
       "actual_cum": 8.507111142387444,
-      "forecast_ytd": 6.926253448890773,
+      "forecast_ytd": 6.912763174307579,
       "target_share": 0.5860638549583035,
       "unknown_share": 1.0
     },
@@ -7815,7 +7815,7 @@
       "horizon": "forecast",
       "target_quarter": "2026Q2",
       "run_date": "2026-01-01",
-      "forecast": 7.89893938355997,
+      "forecast": 7.8989393835599655,
       "actual": 8.400120015840557,
       "actual_cum": 8.507111142387444,
       "forecast_ytd": 7.937179588047005,
@@ -7827,7 +7827,7 @@
       "horizon": "forecast",
       "target_quarter": "2026Q2",
       "run_date": "2026-01-01",
-      "forecast": 11.4753004428686,
+      "forecast": 11.475300442868603,
       "actual": 8.400120015840557,
       "actual_cum": 8.507111142387444,
       "forecast_ytd": 11.475300442868598,
@@ -7863,10 +7863,10 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2026Q1",
       "run_date": "2026-02-01",
-      "forecast": 6.86820798336274,
+      "forecast": 6.868207983362895,
       "actual": 8.658592555212692,
       "actual_cum": 8.658592555212635,
-      "forecast_ytd": 6.86820798336274,
+      "forecast_ytd": 6.868207983362895,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -7875,10 +7875,10 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2026Q1",
       "run_date": "2026-02-01",
-      "forecast": 7.286841488403705,
+      "forecast": 7.286841488403707,
       "actual": 8.658592555212692,
       "actual_cum": 8.658592555212635,
-      "forecast_ytd": 7.286841488403705,
+      "forecast_ytd": 7.286841488403707,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -7887,10 +7887,10 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2026Q1",
       "run_date": "2026-02-01",
-      "forecast": 7.402215177626228,
+      "forecast": 7.402215177626234,
       "actual": 8.658592555212692,
       "actual_cum": 8.658592555212635,
-      "forecast_ytd": 7.402215177626228,
+      "forecast_ytd": 7.402215177626234,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -7923,10 +7923,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2026Q1",
       "run_date": "2026-03-01",
-      "forecast": 6.894406817153809,
+      "forecast": 6.884539525608302,
       "actual": 8.658592555212692,
       "actual_cum": 8.658592555212635,
-      "forecast_ytd": 6.894406817153809,
+      "forecast_ytd": 6.884539525608302,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -7935,10 +7935,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2026Q1",
       "run_date": "2026-03-01",
-      "forecast": 7.414170668897497,
+      "forecast": 7.414170668897499,
       "actual": 8.658592555212692,
       "actual_cum": 8.658592555212635,
-      "forecast_ytd": 7.414170668897497,
+      "forecast_ytd": 7.414170668897499,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -7947,10 +7947,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2026Q1",
       "run_date": "2026-03-01",
-      "forecast": 7.93954032195691,
+      "forecast": 7.939540321956921,
       "actual": 8.658592555212692,
       "actual_cum": 8.658592555212635,
-      "forecast_ytd": 7.93954032195691,
+      "forecast_ytd": 7.939540321956921,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -7983,10 +7983,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2026Q2",
       "run_date": "2026-04-01",
-      "forecast": 6.415541448212259,
+      "forecast": 6.418236105107011,
       "actual": 8.400120015840557,
       "actual_cum": 8.507111142387444,
-      "forecast_ytd": 6.616538769717972,
+      "forecast_ytd": 6.617030229995513,
       "target_share": 0.5860638549583035,
       "unknown_share": 1.0
     },
@@ -7995,7 +7995,7 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2026Q2",
       "run_date": "2026-04-01",
-      "forecast": 7.590674997837919,
+      "forecast": 7.59067499783792,
       "actual": 8.400120015840557,
       "actual_cum": 8.507111142387444,
       "forecast_ytd": 7.711097730622041,
@@ -8007,7 +8007,7 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2026Q2",
       "run_date": "2026-04-01",
-      "forecast": 9.57297153148349,
+      "forecast": 9.572971531483494,
       "actual": 8.400120015840557,
       "actual_cum": 8.507111142387444,
       "forecast_ytd": 9.57297153148351,
@@ -8043,10 +8043,10 @@
       "horizon": "forecast",
       "target_quarter": "2026Q3",
       "run_date": "2026-04-01",
-      "forecast": 5.886988508729174,
+      "forecast": 5.897838340132,
       "actual": 7.98494526424534,
       "actual_cum": 8.299547976199477,
-      "forecast_ytd": 6.326539425825883,
+      "forecast_ytd": 6.331148382855556,
       "target_share": 0.39750426995808313,
       "unknown_share": 1.0
     },
@@ -8055,7 +8055,7 @@
       "horizon": "forecast",
       "target_quarter": "2026Q3",
       "run_date": "2026-04-01",
-      "forecast": 7.46844181051504,
+      "forecast": 7.468441810515042,
       "actual": 7.98494526424534,
       "actual_cum": 8.299547976199477,
       "forecast_ytd": 7.614640966248909,
@@ -8067,7 +8067,7 @@
       "horizon": "forecast",
       "target_quarter": "2026Q3",
       "run_date": "2026-04-01",
-      "forecast": 9.57297153148349,
+      "forecast": 9.572971531483494,
       "actual": 7.98494526424534,
       "actual_cum": 8.299547976199477,
       "forecast_ytd": 9.57297153148351,
@@ -8103,10 +8103,10 @@
       "horizon": "backcast",
       "target_quarter": "2026Q1",
       "run_date": "2026-04-01",
-      "forecast": 6.901117119516442,
+      "forecast": 6.898489224506532,
       "actual": 8.658592555212692,
       "actual_cum": 8.658592555212635,
-      "forecast_ytd": 6.901117119516442,
+      "forecast_ytd": 6.898489224506532,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -8115,10 +8115,10 @@
       "horizon": "backcast",
       "target_quarter": "2026Q1",
       "run_date": "2026-04-01",
-      "forecast": 7.881596035361666,
+      "forecast": 7.881596035361668,
       "actual": 8.658592555212692,
       "actual_cum": 8.658592555212635,
-      "forecast_ytd": 7.881596035361666,
+      "forecast_ytd": 7.881596035361668,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -8127,10 +8127,10 @@
       "horizon": "backcast",
       "target_quarter": "2026Q1",
       "run_date": "2026-04-01",
-      "forecast": 9.57297153148349,
+      "forecast": 9.572971531483494,
       "actual": 8.658592555212692,
       "actual_cum": 8.658592555212635,
-      "forecast_ytd": 9.57297153148349,
+      "forecast_ytd": 9.572971531483494,
       "target_share": 1.0,
       "unknown_share": 1.0
     },
@@ -8163,10 +8163,10 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2026Q2",
       "run_date": "2026-05-01",
-      "forecast": 7.876206940751129,
+      "forecast": 7.876206940751063,
       "actual": 8.400120015840557,
       "actual_cum": 8.507111142387444,
-      "forecast_ytd": 8.200064625937408,
+      "forecast_ytd": 8.200064625937387,
       "target_share": 0.5860638549583035,
       "unknown_share": 0.5860638549583035
     },
@@ -8175,7 +8175,7 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2026Q2",
       "run_date": "2026-05-01",
-      "forecast": 7.96695258110037,
+      "forecast": 7.966952581100368,
       "actual": 8.400120015840557,
       "actual_cum": 8.507111142387444,
       "forecast_ytd": 8.253247365741156,
@@ -8235,7 +8235,7 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2026Q2",
       "run_date": "2026-06-01",
-      "forecast": 8.761124247676868,
+      "forecast": 8.76112424767687,
       "actual": 8.400120015840557,
       "actual_cum": 8.507111142387444,
       "forecast_ytd": 8.718682674153634,
@@ -8247,7 +8247,7 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2026Q2",
       "run_date": "2026-06-01",
-      "forecast": 9.76751358604598,
+      "forecast": 9.767513586045979,
       "actual": 8.400120015840557,
       "actual_cum": 8.507111142387444,
       "forecast_ytd": 9.30849108938714,
@@ -8283,10 +8283,10 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2026Q3",
       "run_date": "2026-07-01",
-      "forecast": 7.211005324647091,
+      "forecast": 7.211005324647113,
       "actual": 7.98494526424534,
       "actual_cum": 8.299547976199477,
-      "forecast_ytd": 7.813831342537436,
+      "forecast_ytd": 7.813831342537458,
       "target_share": 0.39750426995808313,
       "unknown_share": 0.7506052401023663
     },
@@ -8295,7 +8295,7 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2026Q3",
       "run_date": "2026-07-01",
-      "forecast": 8.032598659147476,
+      "forecast": 8.032598659147478,
       "actual": 7.98494526424534,
       "actual_cum": 8.299547976199477,
       "forecast_ytd": 8.271647148177298,
@@ -8307,7 +8307,7 @@
       "horizon": "nowcast_m1",
       "target_quarter": "2026Q3",
       "run_date": "2026-07-01",
-      "forecast": 9.31964110686431,
+      "forecast": 9.319641106864312,
       "actual": 7.98494526424534,
       "actual_cum": 8.299547976199477,
       "forecast_ytd": 9.154779062044494,
@@ -8343,10 +8343,10 @@
       "horizon": "forecast",
       "target_quarter": "2026Q4",
       "run_date": "2026-07-01",
-      "forecast": 8.037748135986899,
+      "forecast": 8.037748135987034,
       "actual": null,
       "actual_cum": null,
-      "forecast_ytd": 7.885617975553338,
+      "forecast_ytd": 7.885617975553405,
       "target_share": 0.32059512781510285,
       "unknown_share": 0.8305599850281651
     },
@@ -8355,7 +8355,7 @@
       "horizon": "forecast",
       "target_quarter": "2026Q4",
       "run_date": "2026-07-01",
-      "forecast": 7.912494004954882,
+      "forecast": 7.912494004954884,
       "actual": null,
       "actual_cum": null,
       "forecast_ytd": 8.156504400320742,
@@ -8367,7 +8367,7 @@
       "horizon": "forecast",
       "target_quarter": "2026Q4",
       "run_date": "2026-07-01",
-      "forecast": 9.31964110686431,
+      "forecast": 9.319641106864312,
       "actual": null,
       "actual_cum": null,
       "forecast_ytd": 9.207633030375373,
@@ -8403,10 +8403,10 @@
       "horizon": "backcast",
       "target_quarter": "2026Q2",
       "run_date": "2026-07-01",
-      "forecast": 7.895810432924599,
+      "forecast": 7.895810432924666,
       "actual": 8.400120015840557,
       "actual_cum": 8.507111142387444,
-      "forecast_ytd": 8.211553524131233,
+      "forecast_ytd": 8.211553524131276,
       "target_share": 0.5860638549583035,
       "unknown_share": 0.5860638549583035
     },
@@ -8415,7 +8415,7 @@
       "horizon": "backcast",
       "target_quarter": "2026Q2",
       "run_date": "2026-07-01",
-      "forecast": 8.26745752002622,
+      "forecast": 8.267457520026223,
       "actual": 8.400120015840557,
       "actual_cum": 8.507111142387444,
       "forecast_ytd": 8.429362448682042,
@@ -8427,7 +8427,7 @@
       "horizon": "backcast",
       "target_quarter": "2026Q2",
       "run_date": "2026-07-01",
-      "forecast": 9.31964110686431,
+      "forecast": 9.319641106864312,
       "actual": 8.400120015840557,
       "actual_cum": 8.507111142387444,
       "forecast_ytd": 9.046009217708217,
@@ -8463,7 +8463,7 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2026Q3",
       "run_date": "2026-08-01",
-      "forecast": 7.600516896238085,
+      "forecast": 7.60051689623813,
       "actual": 7.98494526424534,
       "actual_cum": 8.299547976199477,
       "forecast_ytd": 8.146736058423665,
@@ -8475,7 +8475,7 @@
       "horizon": "nowcast_m2",
       "target_quarter": "2026Q3",
       "run_date": "2026-08-01",
-      "forecast": 7.730984704652372,
+      "forecast": 7.7309847046523705,
       "actual": 7.98494526424534,
       "actual_cum": 8.299547976199477,
       "forecast_ytd": 8.19859756936041,
@@ -8523,10 +8523,10 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2026Q3",
       "run_date": "2026-09-01",
-      "forecast": 7.734919434695109,
+      "forecast": 7.646088209027413,
       "actual": 7.98494526424534,
       "actual_cum": 8.299547976199477,
-      "forecast_ytd": 8.200161641353532,
+      "forecast_ytd": 8.164850849844996,
       "target_share": 0.39750426995808313,
       "unknown_share": 0.39750426995808313
     },
@@ -8535,7 +8535,7 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2026Q3",
       "run_date": "2026-09-01",
-      "forecast": 5.8471478350798405,
+      "forecast": 5.847147835079844,
       "actual": 7.98494526424534,
       "actual_cum": 8.299547976199477,
       "forecast_ytd": 7.449764369800849,
@@ -8547,7 +8547,7 @@
       "horizon": "nowcast_m3",
       "target_quarter": "2026Q3",
       "run_date": "2026-09-01",
-      "forecast": 8.091423963208316,
+      "forecast": 8.091423963208317,
       "actual": 7.98494526424534,
       "actual_cum": 8.299547976199477,
       "forecast_ytd": 8.341873713696923,
